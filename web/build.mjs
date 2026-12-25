@@ -64,8 +64,10 @@ const intro = f => {
   const para = md[f].split(/\n\n+/).find(p=>/^[А-Яа-яЁёA-Za-z«0-9*]/.test(p.trim()) && p.length>37)
   const summary = plain(para||title(f)).replace(/\s+/g,' ').trim()
   const model = f.startsWith('catalog/')&&!f.endsWith('README.md') ? title(f).split(' — ')[0] : ''
-  const text = model && !summary.startsWith(model) ? model + '. ' + summary : summary
-  return text.length<=180 ? text : text.slice(0,180).replace(/\s+\S*$/,'').replace(/[.,;:]$/,'')+'…'
+  const text = model && !summary.startsWith(model) ? title(f) + '. ' + summary : summary
+  if(text.length<=180)return text
+  const sentence = text.slice(0,180).replace(/[^.!?]*$/,'').trim()
+  return sentence.length>=72 ? sentence : text.slice(0,176).replace(/\s+\S*$/,'').replace(/[.,;:]$/,'')+'…'
 }
 const logo = a(root,`<img src="${media('logo.png')}" alt="ESLS" width="89" height="33"><span>База знаний</span>`,'brand')
 const nav = [['','Главная'],['docs/','Статьи'],['catalog/','Каталог'],[accessories,'Аксессуары']]
@@ -97,7 +99,7 @@ function page(route,h,desc,content,kind,source='') {
   const canonical = base+'/'+route
   const is404 = route==='404.html'
   if (!is404) sitemap.push(canonical)
-  const docTitle = route ? h+' · База знаний ESLS' : 'База знаний ESLS — электронные ценники и экраны'
+  const docTitle = route ? (h.includes('ESLS') ? h : h+' · ESLS') : 'Электронные ценники для магазинов — база знаний ESLS'
   const file = route+(is404?'':'index.html')
   const structured = { '@type':kind==='guide'?'TechArticle':kind==='item'?'Product':kind==='home'?'WebSite':'CollectionPage',name:h,url:canonical,description:desc,inLanguage:'ru'}
   if(kind==='item') {
@@ -107,10 +109,19 @@ function page(route,h,desc,content,kind,source='') {
     const sku=md[source].match(/^\| Артикул \| ([^|]+) \|/m)
     if(sku) structured.sku=sku[1].trim()
     else structured.model=h.split(' — ')[0]
+    structured.category=title(path.posix.join(path.posix.dirname(source),'README.md'))
+    structured.additionalProperty=Array.from(md[source].matchAll(/^\| ([^|]+?) \| ([^|]+?) \|$/gm))
+      .filter(([,key])=>/^(Разрешение|Габариты.*|Размеры.*|Материал|Цвет|Основание|Доступные размеры|Размер|Питание|Толщина|Угол обзора|Беспроводная связь|Ширина и высота по чертежу)$/.test(key))
+      .map(([,name,value])=>({'@type':'PropertyValue',name,value:plain(value)}))
+    if(!structured.additionalProperty.length)delete structured.additionalProperty
     delete structured.inLanguage
   }
   if(kind==='guide') {
     structured.headline=h
+    structured.author={'@type':'Organization',name:'ESLS',url:'https://esls.ru/'}
+    structured.articleSection=groups.find(([, ,items])=>items.some(([id])=>doc(id)===source))?.[0]
+    structured.hasPart=Array.from(content.matchAll(/<h2 id="(part-\d+)">([^<]+)<\/h2>/g),([,id,name])=>({'@type':'WebPageElement',name,url:canonical+'#'+id}))
+    if(!structured.hasPart.length)delete structured.hasPart
     structured.publisher={'@type':'Organization',name:'ESLS',url:'https://esls.ru/'}
     structured.mainEntityOfPage=canonical
   }
@@ -137,7 +148,7 @@ function library() {
 const cards = `<div class="cards">${families.map(([k,s,label,img])=>`<a href="${url(cat(k))}" class="card ${k}"><div class="visual"><img alt="" src="${media(img)}"></div><div class="card-caption"><b>${s}</b>${go}</div><span>${label}</span></a>`).join('')}</div>`
 const crumbs = links=>`<nav class="crumbs" aria-label="Хлебные крошки">${[a(root,'Главная'),...links].join(right)}</nav>`
 const home = `<section class="hero"><div class="wrap spotlight"><div class="welcome">
-<h1>База знаний ESLS</h1><p>Электронные ценники, крепёж и управление ценами. От выбора оборудования до интеграции с 1С.</p>
+<h1>База знаний ESLS</h1><p>Как выбрать электронные ценники для магазина, подобрать крепёж и передавать цены из 1С на полку.</p>
 <form class="hero-search" role="search">${glass}<input type="search" aria-label="Поиск по базе знаний" placeholder="Найти статью, модель или артикул" autocomplete="off" maxlength="120"><button type="submit" aria-label="Найти">${go}</button></form>
 <div class="examples">Например ${['VENUS 29','1С','200025'].map(s=>`<button data-query="${s}">${s}</button>`).join('')}</div>
 </div><div class="scene" aria-hidden="true"><div class="orbit"></div><div class="tag"><img src="${media('venus.png')}" fetchpriority="high" alt=""></div>${icon('wifi-high')}</div></div></section>
@@ -145,7 +156,7 @@ const home = `<section class="hero"><div class="wrap spotlight"><div class="welc
 <section class="block articles"><div class="heading"><h2>Статьи и инструкции</h2>${a(root+'docs/','Все статьи'+go)}</div>${library()}</section>
 <section class="assist"><div><h2>Подобрать оборудование</h2><p>Пришлите модель ценника, размеры и фото края полки. Для интеграции укажите конфигурацию учётной системы.</p></div>${a('mailto:director@esls.ru','Написать в ESLS'+icon('arrow-up-right'),'action')}</section></div>`
 page('','База знаний ESLS','Электронные ценники, экраны, крепёж и программы ESLS. Инструкции для магазина, технические характеристики и интеграция с 1С.',home,'home')
-page('docs/','Статьи и инструкции','Руководства ESLS по выбору оборудования, программному обеспечению, переоценке и работе на полке.',`<div class="wrap">${crumbs(['Статьи'])}<h1>Статьи и инструкции</h1>${library()}<h2>Все материалы</h2><div class="reading">${groups.flatMap(g=>g[2]).map(([id])=>{const f=doc(id);return a(url(f),`<h3>${esc(title(f))}</h3><p>${esc(intro(f))}</p>`)}).join('')}</div></div>`,'library')
+page('docs/','Электронные ценники — инструкции для магазина','Руководства ESLS по выбору оборудования, программному обеспечению, переоценке и работе на полке.',`<div class="wrap">${crumbs(['Статьи'])}<h1>Электронные ценники — инструкции для магазина</h1>${library()}<h2>Все материалы</h2><div class="reading">${groups.flatMap(g=>g[2]).map(([id])=>{const f=doc(id);return a(url(f),`<h3>${esc(title(f))}</h3><p>${esc(intro(f))}</p>`)}).join('')}</div></div>`,'library')
 
 function flow(src) {
   const labels = Object.fromEntries([...src.matchAll(/([A-Z])\["([^"]+)"\]/g)].map(m=>[m[1],esc(m[2])]))

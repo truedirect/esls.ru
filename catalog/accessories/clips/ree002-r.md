@@ -4,7 +4,7 @@
 
 Для размещения ценника в отсеке заморозки. Проверьте допустимую температуру и условия эксплуатации самого ценника отдельно от крепежа.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree002-r.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree002-r.jpg" width="305" alt="REE002-R · Штырь для льда"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree002-r.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree002-r.jpg" width="305" alt="REE002-R · Штырь для льда для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Штырь для льда |
 | Применение | Для отсека заморозки |
 
-## Как подобрать
+## Как подобрать зажим для полки или корзины
 
 Для зажима важны материал и толщина края полки. Для корзин измерьте диаметр проволоки. Посадку на ценник проверьте по версии корпуса. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

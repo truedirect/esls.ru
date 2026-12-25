@@ -2,9 +2,9 @@
 
 [Аксессуары](../README.md) / [Клипсы](README.md)
 
-Для плоской полки толщиной 5–12 мм. Проверьте горизонтальное размещение экрана и свободное пространство по краям.
+REE-P013 — горизонтальная клипса для плоской полки толщиной 5–12 мм. Проверьте горизонтальное размещение экрана и свободное пространство по краям.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013.jpg" width="255" alt="REE-P013 · Горизонтальная клипса"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013-diagram.jpg" width="255" alt="Схема применения REE-P013 · Горизонтальная клипса"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013.jpg" width="255" alt="REE-P013 · Горизонтальная клипса для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-p013-diagram.jpg" width="255" alt="Схема применения REE-P013 · Горизонтальная клипса для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Горизонтальная клипса |
 | Применение | Плоская полка 5–12 мм |
 
-## Как подобрать
+## Как подобрать зажим для полки или корзины
 
 Для зажима важны материал и толщина края полки. Для корзин измерьте диаметр проволоки. Посадку на ценник проверьте по версии корпуса. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

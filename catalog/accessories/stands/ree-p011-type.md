@@ -2,9 +2,9 @@
 
 [Аксессуары](../README.md) / [Стойки](README.md)
 
-Для ценника 2,66″. Перед заказом сопоставьте заднюю часть корпуса с изображением исполнения Type.
+REE-P011 Type — настольная стойка 2,66″, вариант Type для ценника 2,66″. Перед заказом сопоставьте заднюю часть корпуса с изображением исполнения Type.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type.jpg" width="255" alt="REE-P011 Type · Настольная стойка 2,66″, вариант Type"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type-diagram.jpg" width="255" alt="Схема применения REE-P011 Type · Настольная стойка 2,66″, вариант Type"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type.jpg" width="255" alt="REE-P011 Type · Настольная стойка 2,66″, вариант Type для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-type-diagram.jpg" width="255" alt="Схема применения REE-P011 Type · Настольная стойка 2,66″, вариант Type для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Настольная стойка |
 | Применение | Опора стойки |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

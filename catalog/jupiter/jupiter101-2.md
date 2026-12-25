@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Полноцветные экраны JUPITER](README.md)
 
+JUPITER 101-2 — двусторонний LCD-экран 10,1″. Разрешение 800 × 1280 пикселей. Габариты корпуса — 242 × 155 × 12,6 мм.
+
+[Вращение и цвет корпуса JUPITER](https://esls.ru/catalog/#jupiter-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png" width="260" alt="JUPITER 101-2"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png" width="260" alt="JUPITER 101-2 · вид 2"></a>
 
 ## Для витрин с обзором с двух сторон
@@ -56,5 +60,7 @@ JUPITER 101-2 воспроизводит видео и последовател�
 ## Выбор модели
 
 Для сравнения — [JUPITER 101-1](jupiter101-1.md).
+
+[Посмотреть видео модели JUPITER 101-2](https://esls.ru/price-tags/jupiter101-2/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка JUPITER 101-2 на esls.ru](https://esls.ru/price-tags/jupiter101-2/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20JUPITER%20101-2) · [Крепёж и аксессуары](../accessories/README.md)

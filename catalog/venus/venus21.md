@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 21 — электронный ценник 2,13″. Разрешение 250 × 128 пикселей. Габариты по чертежу — 71 × 35 × 9,4 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus21-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus21-01.png" width="260" alt="VENUS 21"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus21.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus21.svg" width="260" alt="Пример оформления экрана VENUS 21"></a>
 
 ## Для плотного ряда товаров
@@ -50,5 +54,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 15](venus15.md) · [VENUS 26](venus26.md).
+
+[Посмотреть видео модели VENUS 21](https://esls.ru/price-tags/venus21/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 21 на esls.ru](https://esls.ru/price-tags/venus21/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2021) · [Крепёж и аксессуары](../accessories/README.md)

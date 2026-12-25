@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 35 — электронный ценник 3,5″. Разрешение 184 × 384 пикселей. Габариты по чертежу — 99,5 × 49,5 × 9,8 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus35-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus35-01.png" width="260" alt="VENUS 35"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus35.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus35.svg" width="260" alt="Пример оформления экрана VENUS 35"></a>
 
 ## Для вытянутого макета
@@ -49,5 +53,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 29](venus29.md) · [VENUS 37](venus37.md).
+
+[Посмотреть видео модели VENUS 35](https://esls.ru/price-tags/venus35/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 35 на esls.ru](https://esls.ru/price-tags/venus35/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2035) · [Крепёж и аксессуары](../accessories/README.md)

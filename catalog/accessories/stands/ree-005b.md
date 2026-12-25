@@ -2,9 +2,9 @@
 
 [Аксессуары](../README.md) / [Стойки](README.md)
 
-Для прилавка со свободной площадкой под опору. По схеме сравните глубину основания с малой стойкой REE-008B.
+REE-005B — большая настольная стойка для прилавка со свободной площадкой под опору. По схеме сравните глубину основания с малой стойкой REE-008B.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b.jpg" width="255" alt="REE-005B · Большая настольная стойка"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b-diagram.jpg" width="255" alt="Схема применения REE-005B · Большая настольная стойка"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b.jpg" width="255" alt="REE-005B · Большая настольная стойка для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-005b-diagram.jpg" width="255" alt="Схема применения REE-005B · Большая настольная стойка для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Большая настольная стойка |
 | Применение | Опора стойки |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

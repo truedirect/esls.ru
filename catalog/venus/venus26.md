@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 26 — электронный ценник 2,66″. Разрешение 296 × 152 пикселей. Габариты по чертежу — 85 × 42,5 × 12,9 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus26-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus26-01.png" width="260" alt="VENUS 26"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus26.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus26.svg" width="260" alt="Пример оформления экрана VENUS 26"></a>
 
 ## Для цены и второй строки с условиями
@@ -49,5 +53,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 21](venus21.md) · [VENUS 29](venus29.md).
+
+[Посмотреть видео модели VENUS 26](https://esls.ru/price-tags/venus26/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 26 на esls.ru](https://esls.ru/price-tags/venus26/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2026) · [Крепёж и аксессуары](../accessories/README.md)

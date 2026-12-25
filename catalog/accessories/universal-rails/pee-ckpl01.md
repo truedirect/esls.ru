@@ -2,7 +2,7 @@
 
 [Аксессуары](../README.md) / [Универсальные полочные крепления и аксессуары](README.md)
 
-Для карты 43 × 99 мм. Проверьте, не перекрывает ли длинная вставка цену и товар на ярусе ниже.
+PEE-CKPL01 — держатель карты L для карты 43 × 99 мм. Проверьте, не перекрывает ли длинная вставка цену и товар на ярусе ниже.
 
 <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpl01.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpl01.jpg" width="255" alt="PEE-CKPL01 · Держатель карты L"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpl01-detail.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpl01-detail.jpg" width="255" alt="PEE-CKPL01 · Держатель карты L · вид 2"></a>
 
@@ -16,7 +16,7 @@
 | Цвет | Прозрачный |
 | Карта | 43 × 99 мм |
 
-## Как подобрать
+## Что измерить перед монтажом
 
 Для подбора полочного аксессуара пришлите фото направляющей в разрезе. Для печатной вставки дополнительно укажите размер макета и количество сторон печати.
 

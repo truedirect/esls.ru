@@ -4,7 +4,7 @@
 
 Вариант из двух частей для установки ценника. Примерьте обе части вместе и проверьте расстояние до товара.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007b-2.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007b-2.jpg" width="305" alt="REE-CLIP-007B-2 · Двухсоставной зажим"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007b-2.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007b-2.jpg" width="305" alt="REE-CLIP-007B-2 · Двухсоставной зажим для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Двухсоставной |
 | Применение | Универсальный зажим |
 
-## Как подобрать
+## Как подобрать зажим для полки или корзины
 
 Для зажима важны материал и толщина края полки. Для корзин измерьте диаметр проволоки. Посадку на ценник проверьте по версии корпуса. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

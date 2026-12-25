@@ -4,7 +4,7 @@
 
 Прозрачная опора для ценника. Примерьте её на витрине с товаром и оцените угол чтения через стекло.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004.jpg" width="255" alt="REE-M004 · Настольная стойка"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004-diagram.jpg" width="255" alt="Схема применения REE-M004 · Настольная стойка"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004.jpg" width="255" alt="REE-M004 · Настольная стойка для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-m004-diagram.jpg" width="255" alt="Схема применения REE-M004 · Настольная стойка для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Настольная стойка |
 | Применение | Опора для ценника |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

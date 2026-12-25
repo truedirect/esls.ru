@@ -4,7 +4,7 @@
 
 Белая деталь размером 35 × 25 × 1 мм. Уточните способ соединения с опорой и размер площадки.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-type.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-type.jpg" width="305" alt="REE-P006 Type · Опора REE-P006, вариант Type"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-type.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-type.jpg" width="305" alt="REE-P006 Type · Опора REE-P006, вариант Type для электронного ценника"></a>
 
 ## Характеристики
 
@@ -15,7 +15,7 @@
 | Материал | Пластик |
 | Цвет | Белый |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон.
 

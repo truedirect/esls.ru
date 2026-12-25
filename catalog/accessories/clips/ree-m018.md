@@ -4,7 +4,7 @@
 
 Для прутка корзины или проволоки диаметром 1–14 мм. Проверьте, как держится ценник на выбранной высоте.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018.jpg" width="255" alt="REE-M018 · Вертикальная клипса для корзины"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018-diagram.jpg" width="255" alt="Схема применения REE-M018 · Вертикальная клипса для корзины"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018.jpg" width="255" alt="REE-M018 · Вертикальная клипса для корзины для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-m018-diagram.jpg" width="255" alt="Схема применения REE-M018 · Вертикальная клипса для корзины для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Вертикальная клипса |
 | Применение | Для проволоки/корзин ⌀ 1–14 мм |
 
-## Как подобрать
+## Как подобрать зажим для полки или корзины
 
 Для зажима важны материал и толщина края полки. Для корзин измерьте диаметр проволоки. Посадку на ценник проверьте по версии корпуса. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

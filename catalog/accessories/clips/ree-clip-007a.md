@@ -4,7 +4,7 @@
 
 Исполнение без соединения. Уточните, какие ответные детали понадобятся для корпуса вашей модели.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007a.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007a.jpg" width="305" alt="REE-CLIP-007A · Универсальный зажим без соединения"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007a.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/clips/ree-clip-007a.jpg" width="305" alt="REE-CLIP-007A · Универсальный зажим без соединения для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Без соединения |
 | Применение | Универсальный зажим |
 
-## Как подобрать
+## Как подобрать зажим для полки или корзины
 
 Для зажима важны материал и толщина края полки. Для корзин измерьте диаметр проволоки. Посадку на ценник проверьте по версии корпуса. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

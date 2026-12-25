@@ -2,7 +2,7 @@
 
 [Аксессуары](../README.md) / [Универсальные полочные крепления и аксессуары](README.md)
 
-Для карты 40 × 82 мм. При переходе с размера S проверьте ширину вставки, поскольку у M она меньше.
+PEE-CKPM01 — держатель карты M для карты 40 × 82 мм. При переходе с размера S проверьте ширину вставки, поскольку у M она меньше.
 
 <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpm01.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpm01.jpg" width="255" alt="PEE-CKPM01 · Держатель карты M"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpm01-detail.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckpm01-detail.jpg" width="255" alt="PEE-CKPM01 · Держатель карты M · вид 2"></a>
 
@@ -16,7 +16,7 @@
 | Цвет | Прозрачный |
 | Карта | 40 × 82 мм |
 
-## Как подобрать
+## Что измерить перед монтажом
 
 Для подбора полочного аксессуара пришлите фото направляющей в разрезе. Для печатной вставки дополнительно укажите размер макета и количество сторон печати.
 

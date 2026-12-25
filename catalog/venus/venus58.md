@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 58 — электронный ценник 5,83″. Разрешение 648 × 480 пикселей. Габариты по чертежу — 140 × 117,5 × 13,1 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus58-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus58-01.png" width="260" alt="VENUS 58"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus58.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus58.svg" width="260" alt="Пример оформления экрана VENUS 58"></a>
 
 ## Для витрины с описанием и акцией
@@ -49,5 +53,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 42](venus42.md) · [VENUS 75](venus75.md).
+
+[Посмотреть видео модели VENUS 58](https://esls.ru/price-tags/venus58/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 58 на esls.ru](https://esls.ru/price-tags/venus58/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2058) · [Крепёж и аксессуары](../accessories/README.md)

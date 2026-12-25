@@ -4,7 +4,7 @@
 
 Рассчитан на размер 4,2″. Перед размещением на холодной витрине проверьте температурный диапазон самого устройства. Класс герметичности чехла не указан.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/waterproof/ree-al003.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/waterproof/ree-al003.jpg" width="305" alt="REE-AL003 · Чехол для защиты от воды и льда"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/waterproof/ree-al003.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/waterproof/ree-al003.jpg" width="305" alt="REE-AL003 · Чехол для защиты от воды и льда для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Защита ценника |
 | Применение | Защита от воды и льда |
 
-## Как подобрать
+## Как проверить совместимость чехла с ценником
 
 Сравните габариты устройства и внутренние размеры чехла. Уточните допустимые условия работы комплекта в зоне витрины. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

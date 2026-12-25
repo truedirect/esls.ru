@@ -4,7 +4,7 @@
 
 Под типоразмер 2,66″. Сравните посадочную часть со схемой варианта REE-P011 Type.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011.jpg" width="255" alt="REE-P011 · Настольная стойка 2,66″"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-diagram.jpg" width="255" alt="Схема применения REE-P011 · Настольная стойка 2,66″"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011.jpg" width="255" alt="REE-P011 · Настольная стойка 2,66″ для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p011-diagram.jpg" width="255" alt="Схема применения REE-P011 · Настольная стойка 2,66″ для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Настольная стойка |
 | Применение | Опора стойки |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

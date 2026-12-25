@@ -4,7 +4,7 @@
 
 Исполнение Magnet Strip размером 38 × 28 × 2 мм. Проверьте удержание магнита на материале основания.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-magnet-strip.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-magnet-strip.jpg" width="305" alt="REE-P006 Magnet Strip · Магнитная полоса для стойки"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-magnet-strip.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006-magnet-strip.jpg" width="305" alt="REE-P006 Magnet Strip · Магнитная полоса для стойки для электронного ценника"></a>
 
 ## Характеристики
 
@@ -15,7 +15,7 @@
 | Материал | Пластик |
 | Цвет | Белый |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон.
 

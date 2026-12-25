@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 15 — электронный ценник 1,54″. Разрешение 200 × 200 пикселей. Размеры модуля — 37,11 × 48,43 × 9,1 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus15.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus15.svg" width="260" alt="Пример оформления экрана VENUS 15"></a>
 
 ## Для узкой выкладки
@@ -41,5 +45,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 21](venus21.md).
+
+[Посмотреть видео модели VENUS 15](https://esls.ru/price-tags/venus15/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 15 на esls.ru](https://esls.ru/price-tags/venus15/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2015) · [Крепёж и аксессуары](../accessories/README.md)

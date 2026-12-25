@@ -2,7 +2,7 @@
 
 [Аксессуары](../README.md) / [Универсальные полочные крепления и аксессуары](README.md)
 
-Для карты 43 × 56 мм. Сверьте размеры напечатанной вставки и оставьте поля по краям.
+PEE-CKPS01 — держатель карты S для карты 43 × 56 мм. Сверьте размеры напечатанной вставки и оставьте поля по краям.
 
 <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckps01.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckps01.jpg" width="255" alt="PEE-CKPS01 · Держатель карты S"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckps01-detail.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/universal/pee-ckps01-detail.jpg" width="255" alt="PEE-CKPS01 · Держатель карты S · вид 2"></a>
 
@@ -16,7 +16,7 @@
 | Цвет | Прозрачный |
 | Карта | 43 × 56 мм |
 
-## Как подобрать
+## Что измерить перед монтажом
 
 Для подбора полочного аксессуара пришлите фото направляющей в разрезе. Для печатной вставки дополнительно укажите размер макета и количество сторон печати.
 

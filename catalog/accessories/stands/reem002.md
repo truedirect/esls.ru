@@ -4,7 +4,7 @@
 
 Белая опора для стойки. При подборе сравните площадь основания и посадочную часть с имеющимся держателем.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002.jpg" width="255" alt="REEM002 · Подставка"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002-diagram.jpg" width="255" alt="Схема применения REEM002 · Подставка"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002.jpg" width="255" alt="REEM002 · Подставка для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002-diagram.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/reem002-diagram.jpg" width="255" alt="Схема применения REEM002 · Подставка для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Подставка |
 | Применение | Опора стойки |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

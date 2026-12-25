@@ -1,4 +1,4 @@
-# ESLS.ru — электронные ценники, крепёж и управление ценами
+# Электронные ценники для магазинов — база знаний ESLS
 
 **[Открыть базу знаний ESLS](https://truedirect.github.io/esls.ru/)** · [Статьи](https://truedirect.github.io/esls.ru/docs/) · [Каталог](https://truedirect.github.io/esls.ru/catalog/) · [Аксессуары](https://truedirect.github.io/esls.ru/catalog/accessories/)
 
@@ -7,6 +7,12 @@
 Здесь мы рассказываем, как подобрать устройство под конкретную полку, передать цену из учётной системы на экран и проверить результат в магазине.
 
 [Сайт ESLS](https://esls.ru/) · [Каталог ценников](https://esls.ru/catalog/) · [Крепёж](https://esls.ru/accessories/) · [Программное обеспечение](https://esls.ru/sigma-retail/)
+
+## С чего начать
+
+- [Как работают электронные ценники](docs/how-it-works.md) и как связать товар с экраном на полке.
+- [Как выбрать оборудование для супермаркета](https://esls.ru/questions/supermarket/) и провести [пробный запуск в одном отделе](https://esls.ru/cases-example/).
+- [Как сравнить цену одного ценника](https://esls.ru/questions/cena/) и [бюджет внедрения](https://esls.ru/questions/stoimost-vnedreniya/).
 
 ## [Каталог ESLS](catalog/README.md)
 

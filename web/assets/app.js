@@ -25,8 +25,16 @@ function draw(){
   if(!index)return
   const value=clean(input.value),q=compact(value),terms=value.split(' ')
   active=-1
+  const targets = [
+    [/^(купитьэлектронныеценники|электронныеценникикупить|eslценники|электронныеценникицена)$/, 'catalog/'],
+    [/^(электронныеценникидлямагазинов|электронныеценники|цифровыеценники|электронныйценник|какработаютэлектронныеценники|esl)$/, 'docs/how-it-works/'],
+    [/^(электронныйценникдлясупермаркета|электронныеценникидлясупермаркета)$/, 'docs/why-esls/'],
+    [/^(по|программноеобеспечение)дляэлектронныхценников$/, 'docs/sigma-retail/']
+  ]
+  const best = targets.find(([pattern])=>pattern.test(q))?.[1]
   const found = !q?index.filter(p=>/\/(how-it-works|1c-integration|venus29|price-check|sigma-retail|mounting)\/$/.test(p.url)):
     index.map(p=>{
+      if(best && p.url===root+best)return {p,score:1000}
       if(!terms.every(x=>p.key.includes(x)||p.body.includes(x)))return null
       let score=(p.key===q?150:p.key.startsWith(q)?105:p.key.includes(q)?90:p.body.includes(q)?18:0)
       for(const word of terms)if(p.key.includes(word))score+=15

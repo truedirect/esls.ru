@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 42 — электронный ценник 4,2″. Разрешение 400 × 300 пикселей. Габариты по чертежу — 98 × 88 × 9,9 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus42-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus42-01.png" width="260" alt="VENUS 42"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus42.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus42.svg" width="260" alt="Пример оформления экрана VENUS 42"></a>
 
 ## Для подробной карточки товара
@@ -50,5 +54,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 37](venus37.md) · [VENUS 58](venus58.md).
+
+[Посмотреть видео модели VENUS 42](https://esls.ru/price-tags/venus42/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 42 на esls.ru](https://esls.ru/price-tags/venus42/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2042) · [Крепёж и аксессуары](../accessories/README.md)

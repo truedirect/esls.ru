@@ -4,7 +4,7 @@
 
 На адаптере используется клейкая лента 3M размером 28 × 38 мм. Проверьте покрытие и наличие ровной площадки под ленту.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/adapters/ree-p001-type.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/adapters/ree-p001-type.jpg" width="305" alt="REE-P001 Type · Адаптер с клейкой лентой"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/adapters/ree-p001-type.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/adapters/ree-p001-type.jpg" width="305" alt="REE-P001 Type · Адаптер с клейкой лентой для электронного ценника"></a>
 
 ## Характеристики
 
@@ -15,7 +15,7 @@
 | Материал | ПК |
 | Клейкая лента 3M | 28 × 38 мм |
 
-## Как подобрать
+## Как проверить посадку адаптера
 
 Сверьте обе стороны соединения. С одной стороны адаптер должен подходить к задней стенке ценника, с другой — к опоре, клейкой площадке или магниту.
 

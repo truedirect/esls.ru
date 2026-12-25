@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 29 — электронный ценник 2,9″. Разрешение 296 × 128 пикселей. Габариты по чертежу — 91,5 × 41 × 9,85 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus29-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus29-01.png" width="260" alt="VENUS 29"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus29.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus29.svg" width="260" alt="Пример оформления экрана VENUS 29"></a>
 
 ## Для широкого ценового поля
@@ -51,5 +55,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 26](venus26.md) · [VENUS 35](venus35.md).
+
+[Посмотреть видео модели VENUS 29](https://esls.ru/price-tags/venus29/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 29 на esls.ru](https://esls.ru/price-tags/venus29/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2029) · [Крепёж и аксессуары](../accessories/README.md)

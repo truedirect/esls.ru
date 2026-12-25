@@ -2,9 +2,9 @@
 
 [Аксессуары](../README.md) / [Крючки и подвесные аксессуары](README.md)
 
-Для крючка или проволоки диаметром 3–6 мм. Сравните форму конца крюка со схемой и проверьте, проходит ли упаковка мимо ценника.
+REE-S6-H001 — пег-крюк для крючка или проволоки диаметром 3–6 мм. Сравните форму конца крюка со схемой и проверьте, проходит ли упаковка мимо ценника.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001.png"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001.png" width="255" alt="REE-S6-H001 · Пег-крюк"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001-diagram.png"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001-diagram.png" width="255" alt="Схема применения REE-S6-H001 · Пег-крюк"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001.png"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001.png" width="255" alt="REE-S6-H001 · Пег-крюк для электронного ценника"></a> <a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001-diagram.png"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-s6-h001-diagram.png" width="255" alt="Схема применения REE-S6-H001 · Пег-крюк для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Пег-крюк |
 | Применение | Крюк/проволока, Ø 3–6 мм |
 
-## Как подобрать
+## Как проверить держатель на крючке
 
 Замерьте диаметр прутка и сфотографируйте его изгиб сбоку. Примеряйте держатель вместе с товаром, чтобы упаковку можно было снять, не сдвигая ценник. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

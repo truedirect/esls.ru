@@ -2,6 +2,10 @@
 
 [Каталог ESLS](../README.md) / [Электронные ценники VENUS](README.md)
 
+VENUS 75 — электронный ценник 7,5″. Разрешение 800 × 480 пикселей. Габариты по чертежу — 185 × 128,5 × 13,1 мм.
+
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus75-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus75-01.png" width="260" alt="VENUS 75"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus75.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus75.svg" width="260" alt="Пример оформления экрана VENUS 75"></a>
 
 ## Для крупной информационной карточки
@@ -49,5 +53,7 @@
 ## Выбор модели
 
 Для сравнения — [VENUS 58](venus58.md).
+
+[Посмотреть видео модели VENUS 75](https://esls.ru/price-tags/venus75/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Карточка VENUS 75 на esls.ru](https://esls.ru/price-tags/venus75/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2075) · [Крепёж и аксессуары](../accessories/README.md)

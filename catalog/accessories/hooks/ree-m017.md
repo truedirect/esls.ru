@@ -4,7 +4,7 @@
 
 При выборе REE-M017 уточните способ соединения с корпусом и сравните его с исполнением REE-M017 Ring.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-m017.png"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-m017.png" width="305" alt="REE-M017 · Подвесное крепление"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-m017.png"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/hooks/ree-m017.png" width="305" alt="REE-M017 · Подвесное крепление для электронного ценника"></a>
 
 ## Характеристики
 
@@ -15,7 +15,7 @@
 | Материал | ПК |
 | Цвет | Прозрачный |
 
-## Как подобрать
+## Как проверить держатель на крючке
 
 Замерьте диаметр прутка и сфотографируйте его изгиб сбоку. Примеряйте держатель вместе с товаром, чтобы упаковку можно было снять, не сдвигая ценник. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 

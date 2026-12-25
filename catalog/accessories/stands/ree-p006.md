@@ -4,7 +4,7 @@
 
 Опоры для размещения ценника на горизонтальной поверхности. Проверьте расстояние между опорами, ширину корпуса и свободное место на прилавке.
 
-<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006.jpg" width="305" alt="REE-P006 · Независимые стойки"></a>
+<a href="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006.jpg"><img src="https://esls.ru/wp-content/plugins/esls-accessories/assets/stands/ree-p006.jpg" width="305" alt="REE-P006 · Независимые стойки для электронного ценника"></a>
 
 ## Характеристики
 
@@ -17,7 +17,7 @@
 | Описание | Независимые стойки |
 | Применение | Опора стойки |
 
-## Как подобрать
+## Как проверить стойку на витрине
 
 Измерьте площадку основания и определите нужную высоту экрана. Учитывайте массу устройства, угол обзора и подход покупателей с одной или двух сторон. Сверьте с ESLS модель и версию корпуса, даже если диагональ входит в указанный диапазон.
 
