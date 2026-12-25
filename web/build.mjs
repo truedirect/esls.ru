@@ -156,6 +156,15 @@ const home = `<section class="hero"><div class="wrap spotlight"><div class="welc
 </div><div class="scene" aria-hidden="true"><div class="orbit"></div><div class="tag"><img src="${media('venus.png')}" fetchpriority="high" alt=""></div>${icon('wifi-high')}</div></div></section>
 <div class="wrap"><section class="block"><div class="heading"><h2>Каталог оборудования</h2>${a(root+'catalog/','Весь каталог'+go)}</div>${cards}</section>
 <section class="block articles"><div class="heading"><h2>Статьи и инструкции</h2>${a(root+'docs/','Все статьи'+go)}</div>${library()}</section>
+<section class="block articles"><div class="heading"><h2>Практические примеры для магазина</h2></div>
+<div class="reading">
+${a('https://esls.ru/#live-gallery','<h3>С чего начать в магазине у дома</h3><p>Выберите одну полку и посмотрите, как разместить ценники на двух выкладках одного товара.</p>')}
+${a('https://esls.ru/questions/supermarket/','<h3>Как сравнить три отдела супермаркета</h3><p>Примерьте ценники в бакалее, у овощных лотков и за стеклом холодильника.</p>')}
+${a(root+'catalog/','<h3>Чем отличаются электронная бумага и ЖК-экран</h3><p>Подберите экран для цен, условий скидки или видеоролика.</p>')}
+${a('https://esls.ru/retail-media/#campaign','<h3>Как проверить начало и конец акции на кофе</h3><p>Переключите время показа и сравните объявление со скидкой на ценнике.</p>')}
+${a('https://esls.ru/questions/cena/','<h3>Как рассчитать цену за штуку</h3><p>Введите количество ценников одной модели и стоимость партии из предложения поставщика.</p>')}
+${a('https://esls.ru/questions/stoimost-vnedreniya/','<h3>Из чего складывается бюджет первого года</h3><p>Добавьте 200 мест к учебной смете на 5 000 товаров и проверьте, как изменятся затраты.</p>')}
+</div></section>
 <section class="assist"><div><h2>Подобрать оборудование</h2><p>Пришлите модель ценника, размеры и фото края полки. Для интеграции укажите конфигурацию учётной системы.</p></div>${a('mailto:director@esls.ru','Написать в ESLS'+icon('arrow-up-right'),'action')}</section></div>`
 page('','База знаний ESLS','Электронные ценники, экраны, крепёж и программы ESLS. Инструкции для магазина, технические характеристики и интеграция с 1С.',home,'home')
 page('docs/','Электронные ценники — инструкции для магазина','Руководства ESLS по выбору оборудования, программному обеспечению, переоценке и работе на полке.',`<div class="wrap">${crumbs(['Статьи'])}<h1>Электронные ценники — инструкции для магазина</h1>${library()}<h2>Все материалы</h2><div class="reading">${groups.flatMap(g=>g[2]).map(([id])=>{const f=doc(id);return a(url(f),`<h3>${esc(title(f))}</h3><p>${esc(intro(f))}</p>`)}).join('')}</div></div>`,'library')
