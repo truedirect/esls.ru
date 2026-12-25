@@ -74,4 +74,6 @@ NEPTUN 23 — полочный LCD-экран 23,1″. Разрешение 1920
 
 [Посмотреть видео модели NEPTUN 23](https://esls.ru/price-tags/neptun23/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
+[Обзор 360°](https://esls.ru/price-tags/neptun23/?case=black&angle=45) открывает модель под углом 45°. Поверните корпус и выберите цвет. Чтобы поделиться выбранным ракурсом, скопируйте адрес страницы.
+
 [Карточка NEPTUN 23 на esls.ru](https://esls.ru/price-tags/neptun23/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20NEPTUN%2023) · [Крепёж и аксессуары](../accessories/README.md)

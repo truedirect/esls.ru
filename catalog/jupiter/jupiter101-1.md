@@ -42,4 +42,6 @@ JUPITER 101-1 воспроизводит видео и последовател�
 
 [Посмотреть видео модели JUPITER 101-1](https://esls.ru/price-tags/jupiter101-1/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
+[Обзор 360°](https://esls.ru/price-tags/jupiter101-1/?case=black&angle=45) открывает модель под углом 45°. Поверните корпус и выберите цвет. Чтобы поделиться выбранным ракурсом, скопируйте адрес страницы.
+
 [Карточка JUPITER 101-1 на esls.ru](https://esls.ru/price-tags/jupiter101-1/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20JUPITER%20101-1) · [Крепёж и аксессуары](../accessories/README.md)

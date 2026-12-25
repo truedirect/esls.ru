@@ -58,4 +58,6 @@ VENUS 29 — электронный ценник 2,9″. Разрешение 29
 
 [Посмотреть видео модели VENUS 29](https://esls.ru/price-tags/venus29/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
+[Обзор 360°](https://esls.ru/price-tags/venus29/?case=black&angle=45) открывает модель под углом 45°. Поверните корпус и выберите цвет. Чтобы поделиться выбранным ракурсом, скопируйте адрес страницы.
+
 [Карточка VENUS 29 на esls.ru](https://esls.ru/price-tags/venus29/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2029) · [Крепёж и аксессуары](../accessories/README.md)

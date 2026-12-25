@@ -57,4 +57,6 @@ VENUS 42 — электронный ценник 4,2″. Разрешение 40
 
 [Посмотреть видео модели VENUS 42](https://esls.ru/price-tags/venus42/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
+[Обзор 360°](https://esls.ru/price-tags/venus42/?case=black&angle=45) открывает модель под углом 45°. Поверните корпус и выберите цвет. Чтобы поделиться выбранным ракурсом, скопируйте адрес страницы.
+
 [Карточка VENUS 42 на esls.ru](https://esls.ru/price-tags/venus42/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2042) · [Крепёж и аксессуары](../accessories/README.md)

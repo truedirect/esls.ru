@@ -57,4 +57,6 @@ VENUS 21 — электронный ценник 2,13″. Разрешение 2
 
 [Посмотреть видео модели VENUS 21](https://esls.ru/price-tags/venus21/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
+[Обзор 360°](https://esls.ru/price-tags/venus21/?case=black&angle=45) открывает модель под углом 45°. Поверните корпус и выберите цвет. Чтобы поделиться выбранным ракурсом, скопируйте адрес страницы.
+
 [Карточка VENUS 21 на esls.ru](https://esls.ru/price-tags/venus21/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20VENUS%2021) · [Крепёж и аксессуары](../accessories/README.md)

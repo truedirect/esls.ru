@@ -74,4 +74,6 @@ NEPTUN 35 — полочный LCD-экран 35″. Разрешение 2880 �
 
 [Посмотреть видео модели NEPTUN 35](https://esls.ru/price-tags/neptun35/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
+[Обзор 360°](https://esls.ru/price-tags/neptun35/?case=black&angle=45) открывает модель под углом 45°. Поверните корпус и выберите цвет. Чтобы поделиться выбранным ракурсом, скопируйте адрес страницы.
+
 [Карточка NEPTUN 35 на esls.ru](https://esls.ru/price-tags/neptun35/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20NEPTUN%2035) · [Крепёж и аксессуары](../accessories/README.md)

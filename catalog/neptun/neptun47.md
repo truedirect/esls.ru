@@ -74,4 +74,6 @@ NEPTUN 47 — полочный LCD-экран 47″. Разрешение 3840 �
 
 [Посмотреть видео модели NEPTUN 47](https://esls.ru/price-tags/neptun47/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
+[Обзор 360°](https://esls.ru/price-tags/neptun47/?case=black&angle=45) открывает модель под углом 45°. Поверните корпус и выберите цвет. Чтобы поделиться выбранным ракурсом, скопируйте адрес страницы.
+
 [Карточка NEPTUN 47 на esls.ru](https://esls.ru/price-tags/neptun47/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20NEPTUN%2047) · [Крепёж и аксессуары](../accessories/README.md)
