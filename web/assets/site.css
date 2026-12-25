@@ -229,3 +229,11 @@ dialog::backdrop{background:#041f32a8;backdrop-filter:blur(3px)}
 
 
 .tag img{width:112.87%;max-width:none;transform:translate(-4.2%,-11%)}.photos{min-height:158px}.photos img{color:var(--muted);font-size:14px}
+
+.prose details{border:1px solid var(--line);border-radius:12px;padding:0 17px}
+.prose details+details{margin-top:9px}
+.prose summary{cursor:pointer;padding:13px 0;font-weight:600;color:var(--link)}
+.prose details[open] summary{border-bottom:1px solid var(--line);margin-bottom:13px}
+.prose details ul{margin:12px 0 18px}
+.prose details li{margin-bottom:5px}
+footer .wrap>div{flex-wrap:wrap}

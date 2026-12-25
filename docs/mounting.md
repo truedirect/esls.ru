@@ -17,8 +17,8 @@
 
 В [каталоге креплений ESLS](https://esls.ru/accessories/) для артикула **200025** показаны два способа установки.
 
-- На плоском торце направляющую фиксируют двусторонней клейкой лентой. Перед примеркой проверьте, подходит ли поверхность для приклеивания.
-- В С-образном профиле высотой **27,5–30 мм** используют фиксацию в профиле. Сверьте форму кромок с образцом крепления.
+- [На плоском торце](../catalog/accessories/shelf-guides/200025-tape.md) направляющую фиксируют двусторонней клейкой лентой. Перед примеркой проверьте, подходит ли поверхность для приклеивания.
+- [В С-образном профиле](../catalog/accessories/shelf-guides/200025-profile.md) высотой **27,5–30 мм** используют фиксацию в профиле. Сверьте форму кромок с образцом крепления.
 
 Поэтому одной строки «200025, 100 штук» в заявке недостаточно. Укажите тип полки и способ фиксации. Если у вас несколько типов стеллажей, посчитайте их отдельно.
 
@@ -31,5 +31,164 @@
 - [ ] Сотрудник может заменить один ценник и вернуть его на место без повреждения полки и соседних устройств.
 
 Сохраните фотографию удачной установки и подпишите модель корпуса, артикул крепежа и размеры полки. Это поможет повторить монтаж в следующем магазине с таким же оборудованием.
+
+## Подбор по месту установки
+
+Раскройте нужную группу, чтобы перейти к размерам и схеме крепления. Если знаете артикул, используйте [поиск по каталогу аксессуаров](../catalog/accessories/README.md).
+
+<details>
+<summary>Полочные направляющие и аксессуары</summary>
+
+[Сравнить характеристики](../catalog/accessories/shelf-guides/README.md)
+
+- [200013 — Рельсовое крепление](../catalog/accessories/shelf-guides/200013.md)
+- [200014 — Рельсовое крепление](../catalog/accessories/shelf-guides/200014.md)
+- [200019 — Крепление в С-образный профиль](../catalog/accessories/shelf-guides/200019.md)
+- [200021 — Направляющая для плоской полки](../catalog/accessories/shelf-guides/200021.md)
+- [200023 — Направляющая для полки 20 мм](../catalog/accessories/shelf-guides/200023.md)
+- [200025 — Монтаж на клейкую ленту](../catalog/accessories/shelf-guides/200025-tape.md)
+- [200025 — Монтаж в С-образный профиль](../catalog/accessories/shelf-guides/200025-profile.md)
+- [200026 — Рельсовое крепление](../catalog/accessories/shelf-guides/200026.md)
+- [200029 — Рельсовое крепление](../catalog/accessories/shelf-guides/200029.md)
+- [200030 — Рельсовое крепление](../catalog/accessories/shelf-guides/200030.md)
+- [200035 — Защитный кожух](../catalog/accessories/shelf-guides/200035.md)
+- [MEE-1803 — Защищённый рельс](../catalog/accessories/shelf-guides/mee-1803.md)
+- [REE-M015 — Торцевая заглушка](../catalog/accessories/shelf-guides/ree-m015.md)
+- [Angle-01 — Угловой блок](../catalog/accessories/shelf-guides/angle-01.md)
+- [REE-M020 — Наконечник направляющей](../catalog/accessories/shelf-guides/ree-m020.md)
+
+</details>
+
+<details>
+<summary>Универсальные полочные крепления и аксессуары</summary>
+
+[Сравнить характеристики](../catalog/accessories/universal-rails/README.md)
+
+- [MEE-1803 — Защищённый рельс](../catalog/accessories/universal-rails/mee-1803.md)
+- [REE-DIS-003 — Полочный аксессуар](../catalog/accessories/universal-rails/ree-dis-003.md)
+- [REE-DIS-004 — Стальной аксессуар](../catalog/accessories/universal-rails/ree-dis-004.md)
+- [REE-P003 — Полочное крепление](../catalog/accessories/universal-rails/ree-p003.md)
+- [REE-P003 Magnet — Полочное крепление Magnet](../catalog/accessories/universal-rails/ree-p003-magnet.md)
+- [REE-P004 — Полочное крепление](../catalog/accessories/universal-rails/ree-p004.md)
+- [PEE-PP006 — Вставка с двусторонней печатью](../catalog/accessories/universal-rails/pee-pp006.md)
+- [Цветная лента — Лента для направляющей](../catalog/accessories/universal-rails/colour-tape.md)
+- [REE-POP001 — Зажим](../catalog/accessories/universal-rails/ree-pop001.md)
+- [REE-POP002 — Зажим](../catalog/accessories/universal-rails/ree-pop002.md)
+- [100073 — Полочный аксессуар из ПВХ](../catalog/accessories/universal-rails/100073.md)
+- [ME1805 — Полочный аксессуар из ПВХ](../catalog/accessories/universal-rails/me1805.md)
+- [PEE-CKPS01 — Держатель карты S](../catalog/accessories/universal-rails/pee-ckps01.md)
+- [PEE-CKPM01 — Держатель карты M](../catalog/accessories/universal-rails/pee-ckpm01.md)
+- [PEE-CKPL01 — Держатель карты L](../catalog/accessories/universal-rails/pee-ckpl01.md)
+
+</details>
+
+<details>
+<summary>Адаптеры</summary>
+
+[Сравнить характеристики](../catalog/accessories/adapters/README.md)
+
+- [REE-H001 — Адаптер для ценника](../catalog/accessories/adapters/ree-h001.md)
+- [REE-P001 — Адаптер для ценника](../catalog/accessories/adapters/ree-p001.md)
+- [REE-P001 Type — Адаптер с клейкой лентой](../catalog/accessories/adapters/ree-p001-type.md)
+- [REE-P001 Magnet Stripe — Адаптер с магнитной полосой](../catalog/accessories/adapters/ree-p001-magnet-stripe.md)
+
+</details>
+
+<details>
+<summary>Крючки и подвесные аксессуары</summary>
+
+[Сравнить характеристики](../catalog/accessories/hooks/README.md)
+
+- [REE-S6-H001 — Пег-крюк](../catalog/accessories/hooks/ree-s6-h001.md)
+- [REE-S8-H001 — Пег-крюк](../catalog/accessories/hooks/ree-s8-h001.md)
+- [REE024-S6-H001 — Пег-крюк](../catalog/accessories/hooks/ree024-s6-h001.md)
+- [REE021-S5-H001 — Пег-крюк](../catalog/accessories/hooks/ree021-s5-h001.md)
+- [REE-M012-H001 — Пег-крюк](../catalog/accessories/hooks/ree-m012-h001.md)
+- [REE009B-H001 — Крепление для L-образного крючка](../catalog/accessories/hooks/ree009b-h001.md)
+- [REEM007-H001 — Крепление для L-образного крючка](../catalog/accessories/hooks/reem007-h001.md)
+- [REEM029-H001 — Крепление для L-образного крючка](../catalog/accessories/hooks/reem029-h001.md)
+- [MEE-2310-T — Крепление на пег-крюк](../catalog/accessories/hooks/mee-2310-t.md)
+- [MEE-2310-U — Крепление на проволоку](../catalog/accessories/hooks/mee-2310-u.md)
+- [REE-M013 — Подвесное крепление](../catalog/accessories/hooks/ree-m013.md)
+- [REE-M014 Ring — Двусторонний подвес](../catalog/accessories/hooks/ree-m014-ring.md)
+- [REE-M017 Ring — Односторонний подвес](../catalog/accessories/hooks/ree-m017-ring.md)
+- [REE-M017 — Подвесное крепление](../catalog/accessories/hooks/ree-m017.md)
+- [REE-M003 — Крепление на крюк-вешалку](../catalog/accessories/hooks/ree-m003.md)
+
+</details>
+
+<details>
+<summary>Клипсы</summary>
+
+[Сравнить характеристики](../catalog/accessories/clips/README.md)
+
+- [REE-003A-H001 — Универсальный зажим](../catalog/accessories/clips/ree-003a-h001.md)
+- [200021 — Клипса для плоской полки](../catalog/accessories/clips/200021.md)
+- [200023 — Клипса для плоской полки](../catalog/accessories/clips/200023.md)
+- [MEE-2002 — Клипса для стеклянной полки](../catalog/accessories/clips/mee-2002.md)
+- [REE026-H001 — Универсальный зажим](../catalog/accessories/clips/ree026-h001.md)
+- [REE027-H001 — Универсальный зажим](../catalog/accessories/clips/ree027-h001.md)
+- [REE027B-H001 — Универсальный зажим](../catalog/accessories/clips/ree027b-h001.md)
+- [REE-P013 — Горизонтальная клипса](../catalog/accessories/clips/ree-p013.md)
+- [REE004B-H001 — Вертикальная клипса](../catalog/accessories/clips/ree004b-h001.md)
+- [REE031 — Универсальный зажим](../catalog/accessories/clips/ree031.md)
+- [REE002-R — Штырь для льда](../catalog/accessories/clips/ree002-r.md)
+- [REE-CLIP-007A — Универсальный зажим без соединения](../catalog/accessories/clips/ree-clip-007a.md)
+- [REE-CLIP-007A-1 — Односоставной зажим](../catalog/accessories/clips/ree-clip-007a-1.md)
+- [REE-CLIP-007B-2 — Двухсоставной зажим](../catalog/accessories/clips/ree-clip-007b-2.md)
+- [REE-M018 — Вертикальная клипса для корзины](../catalog/accessories/clips/ree-m018.md)
+- [REE-M016 — Фиксатор для ценника](../catalog/accessories/clips/ree-m016.md)
+
+</details>
+
+<details>
+<summary>Стойки</summary>
+
+[Сравнить характеристики](../catalog/accessories/stands/README.md)
+
+- [REE-P006 — Независимые стойки](../catalog/accessories/stands/ree-p006.md)
+- [REE-P006 Type — Опора REE-P006, вариант Type](../catalog/accessories/stands/ree-p006-type.md)
+- [REE-P006 Magnet Strip — Магнитная полоса для стойки](../catalog/accessories/stands/ree-p006-magnet-strip.md)
+- [REE-005B — Большая настольная стойка](../catalog/accessories/stands/ree-005b.md)
+- [REE-008B — Малая настольная стойка](../catalog/accessories/stands/ree-008b.md)
+- [REE-M004 — Настольная стойка](../catalog/accessories/stands/ree-m004.md)
+- [REE019 — Магнитная опора без шарниров](../catalog/accessories/stands/ree019.md)
+- [REE019-1 — Магнитная опора с шарниром](../catalog/accessories/stands/ree019-1.md)
+- [REEM002 — Подставка](../catalog/accessories/stands/reem002.md)
+- [REE-P011 — Настольная стойка 2,66″](../catalog/accessories/stands/ree-p011.md)
+- [REE-P011 Type — Настольная стойка 2,66″, вариант Type](../catalog/accessories/stands/ree-p011-type.md)
+- [REE-P012 — Настольная стойка 2,9″](../catalog/accessories/stands/ree-p012.md)
+- [REE-P012 Type — Настольная стойка 2,9″, вариант Type](../catalog/accessories/stands/ree-p012-type.md)
+- [REE006B-280-PAT028 — Регулируемая односторонняя стойка](../catalog/accessories/stands/ree006b-280-pat028.md)
+- [REE010-450-PAT019 — Регулируемая двусторонняя стойка](../catalog/accessories/stands/ree010-450-pat019.md)
+- [REE012-500-PAT019 — Двусторонняя металлическая стойка](../catalog/accessories/stands/ree012-500-pat019.md)
+- [REE012-PAT019 — Двусторонняя металлическая стойка](../catalog/accessories/stands/ree012-pat019.md)
+- [REE011-PAT019 — Держатель для корзины](../catalog/accessories/stands/ree011-pat019.md)
+
+</details>
+
+<details>
+<summary>Водонепроницаемые чехлы</summary>
+
+[Сравнить характеристики](../catalog/accessories/waterproof/README.md)
+
+- [REE-M005 — Защитный чехол](../catalog/accessories/waterproof/ree-m005.md)
+- [REE-AL003 — Чехол для защиты от воды и льда](../catalog/accessories/waterproof/ree-al003.md)
+
+</details>
+
+<details>
+<summary>Подвесные чехлы</summary>
+
+[Сравнить характеристики](../catalog/accessories/hanging/README.md)
+
+- [REE-XG001 — Односторонний подвесной чехол](../catalog/accessories/hanging/ree-xg001.md)
+- [REE-XG002 — Двусторонний подвесной чехол](../catalog/accessories/hanging/ree-xg002.md)
+- [REE-XG003 — Односторонний подвесной чехол](../catalog/accessories/hanging/ree-xg003.md)
+- [REE-XG004 — Двусторонний подвесной чехол](../catalog/accessories/hanging/ree-xg004.md)
+- [REE-XG005 — Односторонний подвесной чехол](../catalog/accessories/hanging/ree-xg005.md)
+- [REE-XG006 — Двусторонний подвесной чехол](../catalog/accessories/hanging/ree-xg006.md)
+
+</details>
 
 [Каталог крепежа](https://esls.ru/accessories/) · [Привязка ценника к товару](product-binding.md) · [К оглавлению](../README.md)

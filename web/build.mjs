@@ -62,7 +62,10 @@ const sections = data.filter(f=>f.startsWith(accessories)&&f.endsWith('/README.m
 const list = k=>data.filter(f=>f.startsWith('catalog/'+k+'/')&&!f.endsWith('/README.md'))
 const intro = f => {
   const para = md[f].split(/\n\n+/).find(p=>/^[А-Яа-яЁёA-Za-z«0-9*]/.test(p.trim()) && p.length>37)
-  return (plain(para||title(f)).replace(/\s+/g,' ').slice(0,180).replace(/\s+\S*$/,'')+'…')
+  const summary = plain(para||title(f)).replace(/\s+/g,' ').trim()
+  const model = f.startsWith('catalog/')&&!f.endsWith('README.md') ? title(f).split(' — ')[0] : ''
+  const text = model && !summary.startsWith(model) ? model + '. ' + summary : summary
+  return text.length<=180 ? text : text.slice(0,180).replace(/\s+\S*$/,'').replace(/[.,;:]$/,'')+'…'
 }
 const logo = a(root,`<img src="${media('logo.png')}" alt="ESLS" width="89" height="33"><span>База знаний</span>`,'brand')
 const nav = [['','Главная'],['docs/','Статьи'],['catalog/','Каталог'],[accessories,'Аксессуары']]
@@ -77,29 +80,53 @@ ${a('https://esls.ru/','esls.ru '+icon('arrow-up-right'),'external')}
 }
 const modal = `<dialog id="finder" aria-label="Поиск по базе знаний"><form class="searchbox" role="search">${glass}<input type="search" placeholder="Статья, модель или артикул" aria-label="Введите запрос" autocomplete="off" maxlength="120"><button type="button" aria-label="Закрыть поиск" data-close>${icon('x')}</button></form>
 <div class="results" aria-live="polite"></div></dialog>`
-const footer = `<footer><div class="wrap">${logo}<div>${a('mailto:director@esls.ru','director@esls.ru')}${a(repo,'GitHub '+icon('arrow-up-right'))}${a('https://esls.ru/','Сайт ESLS '+icon('arrow-up-right'))}</div></div></footer>${modal}`
+const footer = `<footer><div class="wrap">${logo}<div>${a('mailto:director@esls.ru','director@esls.ru')}${a(root+'sitemap.xml','Карта сайта XML')}${a(repo,'GitHub '+icon('arrow-up-right'))}${a('https://esls.ru/','Сайт ESLS '+icon('arrow-up-right'))}</div></div></footer>${modal}`
+function breadcrumbs(route,h) {
+  const parts=route.split('/').filter(Boolean)
+  const names=['База знаний ESLS']
+  for(let i=1;i<parts.length;i++){
+    const prefix=parts.slice(0,i).join('/')
+    names.push(prefix==='docs'?'Статьи':prefix==='catalog'?'Каталог':prefix===accessories.slice(0,-1)?'Аксессуары':title(prefix+'/README.md'))
+  }
+  names.push(h)
+  return {'@type':'BreadcrumbList',itemListElement:names.map((name,i)=>({
+    '@type':'ListItem',position:i+1,name,item:base+'/'+(i?parts.slice(0,i).join('/')+'/':'')
+  }))}
+}
 function page(route,h,desc,content,kind,source='') {
   const canonical = base+'/'+route
   const is404 = route==='404.html'
   if (!is404) sitemap.push(canonical)
   const docTitle = route ? h+' · База знаний ESLS' : 'База знаний ESLS — электронные ценники и экраны'
   const file = route+(is404?'':'index.html')
-  const structured = { '@context':'https://schema.org','@type':kind==='guide'?'TechArticle':kind==='item'?'Product':kind==='home'?'WebSite':'CollectionPage',name:h,url:canonical,description:desc,inLanguage:'ru'}
+  const structured = { '@type':kind==='guide'?'TechArticle':kind==='item'?'Product':kind==='home'?'WebSite':'CollectionPage',name:h,url:canonical,description:desc,inLanguage:'ru'}
   if(kind==='item') {
     const img=md[source].match(/<img src="([^"]+)"/)
     if(img) structured.image=img[1]
     structured.brand={'@type':'Brand',name:'ESLS'}
+    const sku=md[source].match(/^\| Артикул \| ([^|]+) \|/m)
+    if(sku) structured.sku=sku[1].trim()
+    else structured.model=h.split(' — ')[0]
+    delete structured.inLanguage
   }
+  if(kind==='guide') {
+    structured.headline=h
+    structured.publisher={'@type':'Organization',name:'ESLS',url:'https://esls.ru/'}
+    structured.mainEntityOfPage=canonical
+  }
+  const graph=[structured]
+  if(route && !is404) graph.push(breadcrumbs(route,h))
   write(file,`<!doctype html>
 <html lang="ru" data-root="${root}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(docTitle)}</title><meta name="description" content="${esc(desc)}">
 ${is404?'<meta name="robots" content="noindex">':`<link rel="canonical" href="${esc(canonical)}">`}
-<meta property="og:title" content="${esc(docTitle)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${base}/assets/venus.png"><meta property="og:url" content="${esc(canonical)}">
+<meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="База знаний ESLS"><meta property="og:type" content="${kind==='guide'?'article':'website'}">
+<meta property="og:title" content="${esc(docTitle)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${esc(structured.image||base+'/assets/venus.png')}"><meta property="og:url" content="${esc(canonical)}">
 <meta name="theme-color" content="#092d40"><link rel="icon" href="${media('logo.png')}">
 <link rel="preload" href="${media('inter-600.woff')}" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="${media('site.css')}"><script defer src="${media('app.js')}"></script>
-<script type="application/ld+json">${JSON.stringify(structured).replaceAll('<','\\u003c')}</script></head>
+<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script></head>
 <body class="${kind}">${header(route)}<main id="main">${content}</main>${footer}</body></html>`)
   if(!is404)search.push({url:root+route,title:h,group:kind==='item'?(route.startsWith(accessories)?title(cat(route.split('/').slice(1,3).join('/'))):'Каталог'):kind==='guide'?'Статья':'Раздел',
     text:kind==='guide'||kind==='item'?plain(md[source].replace(/^# .*\n/,'')).replace(/\s+/g,' '):desc})
@@ -187,15 +214,32 @@ write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http
 cpSync('web/assets',out+'assets',{recursive:true})
 const routes = new Set(search.map(item=>item.url))
 if(routes.size!==data.length+1)throw Error('Duplicate route')
+const titles = new Set(), descriptions = new Set(), edges = new Map()
 let checked=0
 for(const route of routes){
   const markup=read(out+route.slice(root.length)+'index.html','utf8')
   if((markup.match(/<h1>/g)||[]).length!==1||markup.includes('undefined'))throw Error('Invalid page '+route)
+  for(const [set,pattern] of [[titles,/<title>(.*?)<\/title>/],[descriptions,/<meta name="description" content="([^"]+)"/]]){
+    const value=markup.match(pattern)?.[1]
+    if(!value||set.has(value))throw Error('Empty or repeated metadata '+route+' '+value)
+    set.add(value)
+  }
+  if(!markup.includes('rel="canonical" href="'+base+'/'+route.slice(root.length)+'"')||markup.includes('content="noindex"'))throw Error('Invalid canonical or robots '+route)
+  const body=markup.match(/<div class="prose">([\s\S]*?)<div class="end">/)?.[1]||''
+  edges.set(route,new Set([...body.matchAll(/href="([^"]+)"/g)].map(m=>m[1])))
   for(const [,dest] of markup.matchAll(/href="([^"]+)"/g)){
     if(!dest.startsWith('/')||dest.startsWith(root+'assets/'))continue
+    if(dest===root+'sitemap.xml')continue
     if(!routes.has(dest.split('#')[0]))throw Error(route+' → '+dest)
     checked++
   }
 }
+const guides = search.filter(p=>p.group==='Статья')
+const products = data.filter(f=>f.startsWith('catalog/')&&!f.endsWith('/README.md')).map(url)
+for(const product of products){
+  if(!guides.some(g=>edges.get(g.url).has(product)&&edges.get(product).has(g.url)))
+    throw Error('Missing two-way article link for '+product)
+}
+console.log(products.length+' product pages with reciprocal links')
 console.log(routes.size+' pages, '+checked+' internal links checked')
 

@@ -49,6 +49,10 @@ JUPITER 101-2 воспроизводит видео и последовател�
 
 [Стойки и держатели](../accessories/stands/README.md) · [Управление контентом](../../docs/sigma-retail.md)
 
+## Статьи по теме
+
+- [Документы на ПО и оборудование](../../docs/software-registration.md)
+
 ## Выбор модели
 
 Для сравнения — [JUPITER 101-1](jupiter101-1.md).
