@@ -149,6 +149,15 @@ function library() {
 }
 const cards = `<div class="cards">${families.map(([k,s,label,img])=>`<a href="${url(cat(k))}" class="card ${k}"><div class="visual"><img alt="" src="${media(img)}"></div><div class="card-caption"><b>${s}</b>${go}</div><span>${label}</span></a>`).join('')}</div>`
 const crumbs = links=>`<nav class="crumbs" aria-label="Хлебные крошки">${[a(root,'Главная'),...links].join(right)}</nav>`
+// Read only the title and canonical link. Full articles stay on GitHub and esls.ru.
+const blogLinks = readdirSync('blog').filter(name=>name.endsWith('.md')&&name!=='README.md').sort().map(name=>{
+  const source=read('blog/'+name,'utf8')
+  const heading=source.match(/^# (.+)$/m)?.[1]
+  const slug=name.slice(0,-3)
+  const original='https://esls.ru/'+slug+'/'
+  if(!heading||!/^[a-z0-9][a-z0-9-]*$/.test(slug)||!source.includes(']('+original+')'))throw Error('Check blog article '+name)
+  return a(original,'<h3>'+esc(heading)+'</h3><p>Читать на esls.ru</p>')
+}).join('')
 const home = `<section class="hero"><div class="wrap spotlight"><div class="welcome">
 <h1>База знаний ESLS</h1><p>Как выбрать электронные ценники для магазина, подобрать крепёж и передавать цены из 1С на полку.</p>
 <form class="hero-search" role="search">${glass}<input type="search" aria-label="Поиск по базе знаний" placeholder="Найти статью, модель или артикул" autocomplete="off" maxlength="120"><button type="submit" aria-label="Найти">${go}</button></form>
@@ -165,6 +174,7 @@ ${a('https://esls.ru/retail-media/#campaign','<h3>Как проверить на
 ${a('https://esls.ru/questions/cena/','<h3>Как рассчитать цену за штуку</h3><p>Введите количество ценников одной модели и стоимость партии из предложения поставщика.</p>')}
 ${a('https://esls.ru/questions/stoimost-vnedreniya/','<h3>Из чего складывается бюджет первого года</h3><p>Добавьте 200 мест к учебной смете на 5 000 товаров и проверьте, как изменятся затраты.</p>')}
 </div></section>
+<section class="block articles"><div class="heading"><h2>Блог ESLS</h2>${a(repo+'/tree/main/blog','Статьи на GitHub'+icon('arrow-up-right'))}</div><div class="reading">${blogLinks}</div></section>
 <section class="assist"><div><h2>Подобрать оборудование</h2><p>Пришлите модель ценника, размеры и фото края полки. Для интеграции укажите конфигурацию учётной системы.</p></div>${a('mailto:director@esls.ru','Написать в ESLS'+icon('arrow-up-right'),'action')}</section></div>`
 page('','База знаний ESLS','Электронные ценники, экраны, крепёж и программы ESLS. Инструкции для магазина, технические характеристики и интеграция с 1С.',home,'home')
 page('docs/','Электронные ценники — инструкции для магазина','Руководства ESLS по выбору оборудования, программному обеспечению, переоценке и работе на полке.',`<div class="wrap">${crumbs(['Статьи'])}<h1>Электронные ценники — инструкции для магазина</h1>${library()}<h2>Все материалы</h2><div class="reading">${groups.flatMap(g=>g[2]).map(([id])=>{const f=doc(id);return a(url(f),`<h3>${esc(title(f))}</h3><p>${esc(intro(f))}</p>`)}).join('')}</div></div>`,'library')
