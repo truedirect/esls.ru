@@ -1,0 +1,201 @@
+import { readFileSync as read, writeFileSync, mkdirSync, readdirSync, cpSync } from 'node:fs'
+import path from 'node:path'
+import { marked } from 'marked'
+
+const base = (process.env.PAGES_URL || 'https://truedirect.github.io/esls.ru').replace(/\/$/, '')
+const root = new URL(base+'/').pathname
+const repo = 'https://github.com/truedirect/esls.ru'
+const out = '_site/'
+const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const plain = s => s.replace(/<[^>]*>/g,' ').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/[#|*`]/g,' ').replace(/ +/g,' ').trim()
+function write(file, data) {
+  mkdirSync(path.dirname(out+file),{recursive:true})
+  writeFileSync(out+file,data)
+}
+const md = {}
+for (const file of ['README.md',...['docs','catalog'].flatMap(dir =>
+  readdirSync(dir,{recursive:true}).filter(f=>f.endsWith('.md')).map(f=>dir+'/'+f))])
+  md[file] = read(file,'utf8')
+const url = file => root + file.replace(/(^|\/)README\.md$/,'$1').replace(/\.md$/,'/')
+const title = file => plain(md[file].split('\n')[0])
+const data = Object.keys(md)
+const search = []
+const sitemap = []
+const a = (href,text,cls='') => `<a class="${cls}" href="${esc(href)}">${text}</a>`
+const doc = id => 'docs/'+id+'.md'
+const cat = k => 'catalog/'+k+'/README.md'
+const media = name => root+'assets/'+name
+const svg = {}
+function icon(name) {
+  if (!svg[name]) svg[name] = read('web/icons/'+name+'.svg','utf8').trim().replace('<svg ', '<svg aria-hidden="true" focusable="false" class="tableads-icon" ')
+  return svg[name]
+}
+const go = icon('arrow-right'), right = icon('caret-right'), glass = icon('magnifying-glass')
+const groups = [
+  ['Основы технологии','book-open',[
+    ['how-it-works','Как работают электронные ценники'],
+    ['why-esls','Преимущества ESLS для магазина'],
+    ['production','Производство и заказы OEM']
+  ]],
+  ['Программы и интеграции','plugs-connected',[
+    ['sigma-retail','Возможности «Сигма-ретейл»'],
+    ['1c-integration','Интеграция с 1С'],
+    ['software-registration','Роспатент и реестр Минцифры']
+  ]],
+  ['Работа в магазине','toolbox',[
+    ['mounting','Подбор крепежа и монтаж'],
+    ['product-binding','Привязка ценника к товару'],
+    ['price-check','Проверка цен на полке и кассе']
+  ]]
+]
+const articles = groups.flatMap(g=>g[2])
+const other = data.filter(f=>f.startsWith('docs/') && !articles.some(([id])=>doc(id)===f))
+if (other.length) groups.push(['Другие статьи','books',other.map(f=>[f.slice(5,-3),title(f)])])
+const families = [
+ ['venus','VENUS','Электронные ценники','venus-42-384.webp'],
+ ['jupiter','JUPITER','Полноцветные LCD-экраны','jupiter.png'],
+ ['neptun','NEPTUN','Полочные экраны','neptun-960.webp'],
+ ['accessories','Аксессуары','Крепёж и системы монтажа','rail.png']
+]
+const accessories = 'catalog/accessories/'
+const sections = data.filter(f=>f.startsWith(accessories)&&f.endsWith('/README.md')&&f!==cat('accessories'))
+const list = k=>data.filter(f=>f.startsWith('catalog/'+k+'/')&&!f.endsWith('/README.md'))
+const intro = f => {
+  const para = md[f].split(/\n\n+/).find(p=>/^[А-Яа-яЁёA-Za-z«0-9*]/.test(p.trim()) && p.length>37)
+  return (plain(para||title(f)).replace(/\s+/g,' ').slice(0,180).replace(/\s+\S*$/,'')+'…')
+}
+const logo = a(root,`<img src="${media('logo.png')}" alt="ESLS" width="89" height="33"><span>База знаний</span>`,'brand')
+const nav = [['','Главная'],['docs/','Статьи'],['catalog/','Каталог'],[accessories,'Аксессуары']]
+function header(route) {
+  const active = nav.filter(([part])=>route.startsWith(part)).at(-1)[0]
+  return `<a class="jump" href="#main">К содержанию</a>
+<header class="top"><div class="wrap topbar">${logo}
+<nav id="nav" aria-label="Разделы">${nav.map(([part,n])=>`<a href="${root+part}"${part===active?' aria-current="page"':''}>${n}</a>`).join('')}</nav>
+<div class="actions">${route?`<button class="find" data-search aria-label="Поиск по базе знаний">${glass}<span>Поиск</span></button>`:''}
+${a('https://esls.ru/','esls.ru '+icon('arrow-up-right'),'external')}
+<button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav">${icon('list')}${icon('x')}</button></div></div></header>`
+}
+const modal = `<dialog id="finder" aria-label="Поиск по базе знаний"><form class="searchbox" role="search">${glass}<input type="search" placeholder="Статья, модель или артикул" aria-label="Введите запрос" autocomplete="off" maxlength="120"><button type="button" aria-label="Закрыть поиск" data-close>${icon('x')}</button></form>
+<div class="results" aria-live="polite"></div></dialog>`
+const footer = `<footer><div class="wrap">${logo}<div>${a('mailto:director@esls.ru','director@esls.ru')}${a(repo,'GitHub '+icon('arrow-up-right'))}${a('https://esls.ru/','Сайт ESLS '+icon('arrow-up-right'))}</div></div></footer>${modal}`
+function page(route,h,desc,content,kind,source='') {
+  const canonical = base+'/'+route
+  const is404 = route==='404.html'
+  if (!is404) sitemap.push(canonical)
+  const docTitle = route ? h+' · База знаний ESLS' : 'База знаний ESLS — электронные ценники и экраны'
+  const file = route+(is404?'':'index.html')
+  const structured = { '@context':'https://schema.org','@type':kind==='guide'?'TechArticle':kind==='item'?'Product':kind==='home'?'WebSite':'CollectionPage',name:h,url:canonical,description:desc,inLanguage:'ru'}
+  if(kind==='item') {
+    const img=md[source].match(/<img src="([^"]+)"/)
+    if(img) structured.image=img[1]
+    structured.brand={'@type':'Brand',name:'ESLS'}
+  }
+  write(file,`<!doctype html>
+<html lang="ru" data-root="${root}"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(docTitle)}</title><meta name="description" content="${esc(desc)}">
+${is404?'<meta name="robots" content="noindex">':`<link rel="canonical" href="${esc(canonical)}">`}
+<meta property="og:title" content="${esc(docTitle)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${base}/assets/venus.png"><meta property="og:url" content="${esc(canonical)}">
+<meta name="theme-color" content="#092d40"><link rel="icon" href="${media('logo.png')}">
+<link rel="preload" href="${media('inter-600.woff')}" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="${media('site.css')}"><script defer src="${media('app.js')}"></script>
+<script type="application/ld+json">${JSON.stringify(structured).replaceAll('<','\\u003c')}</script></head>
+<body class="${kind}">${header(route)}<main id="main">${content}</main>${footer}</body></html>`)
+  if(!is404)search.push({url:root+route,title:h,group:kind==='item'?(route.startsWith(accessories)?title(cat(route.split('/').slice(1,3).join('/'))):'Каталог'):kind==='guide'?'Статья':'Раздел',
+    text:kind==='guide'||kind==='item'?plain(md[source].replace(/^# .*\n/,'')).replace(/\s+/g,' '):desc})
+}
+function library() {
+  return `<div class="topics">${groups.map(([label,i,items])=>`<section><h3>${icon(i)}${label}</h3>${items.map(([id,short])=>a(url(doc(id)),esc(short)+right)).join('')}</section>`).join('')}</div>`
+}
+const cards = `<div class="cards">${families.map(([k,s,label,img])=>`<a href="${url(cat(k))}" class="card ${k}"><div class="visual"><img alt="" src="${media(img)}"></div><div class="card-caption"><b>${s}</b>${go}</div><span>${label}</span></a>`).join('')}</div>`
+const crumbs = links=>`<nav class="crumbs" aria-label="Хлебные крошки">${[a(root,'Главная'),...links].join(right)}</nav>`
+const home = `<section class="hero"><div class="wrap spotlight"><div class="welcome">
+<h1>База знаний ESLS</h1><p>Электронные ценники, крепёж и управление ценами. От выбора оборудования до интеграции с 1С.</p>
+<form class="hero-search" role="search">${glass}<input type="search" aria-label="Поиск по базе знаний" placeholder="Найти статью, модель или артикул" autocomplete="off" maxlength="120"><button type="submit" aria-label="Найти">${go}</button></form>
+<div class="examples">Например ${['VENUS 29','1С','200025'].map(s=>`<button data-query="${s}">${s}</button>`).join('')}</div>
+</div><div class="scene" aria-hidden="true"><div class="orbit"></div><div class="tag"><img src="${media('venus.png')}" fetchpriority="high" alt=""></div>${icon('wifi-high')}</div></div></section>
+<div class="wrap"><section class="block"><div class="heading"><h2>Каталог оборудования</h2>${a(root+'catalog/','Весь каталог'+go)}</div>${cards}</section>
+<section class="block articles"><div class="heading"><h2>Статьи и инструкции</h2>${a(root+'docs/','Все статьи'+go)}</div>${library()}</section>
+<section class="assist"><div><h2>Подобрать оборудование</h2><p>Пришлите модель ценника, размеры и фото края полки. Для интеграции укажите конфигурацию учётной системы.</p></div>${a('mailto:director@esls.ru','Написать в ESLS'+icon('arrow-up-right'),'action')}</section></div>`
+page('','База знаний ESLS','Электронные ценники, экраны, крепёж и программы ESLS. Инструкции для магазина, технические характеристики и интеграция с 1С.',home,'home')
+page('docs/','Статьи и инструкции','Руководства ESLS по выбору оборудования, программному обеспечению, переоценке и работе на полке.',`<div class="wrap">${crumbs(['Статьи'])}<h1>Статьи и инструкции</h1>${library()}<h2>Все материалы</h2><div class="reading">${groups.flatMap(g=>g[2]).map(([id])=>{const f=doc(id);return a(url(f),`<h3>${esc(title(f))}</h3><p>${esc(intro(f))}</p>`)}).join('')}</div></div>`,'library')
+
+function flow(src) {
+  const labels = Object.fromEntries([...src.matchAll(/([A-Z])\["([^"]+)"\]/g)].map(m=>[m[1],esc(m[2])]))
+  if (!labels.A || !labels.E) throw Error('Unknown flow')
+  const sequence = keys=>keys.map(k=>`<span>${labels[k]}</span>`).join(go)
+  return `<figure class="flow"><figcaption>${labels.A}</figcaption><div>${sequence(labels.G?['B','C','D','E']:['B','D','E'])}</div><div>${sequence(labels.G?['F']:['C'])}</div>${labels.G?`<strong>${labels.G}</strong>`:''}</figure>`
+}
+function render(f) {
+  const heads = []
+  let src=md[f].replace(/^# .*\n/,'').trim()
+  if (/^\[(Каталог ESLS|Аксессуары|Весь каталог|База знаний)\]/.test(src)) src=src.slice(src.indexOf('\n')).trim()
+  let html = marked.parse(src)
+    .replace(/<a href="([^"]*\.md)(#[^"]*)?"/g,(_,dest,hash)=>{
+      if(dest.includes(':'))return `<a href="${dest}${hash||''}"`
+      const file=path.posix.normalize(path.posix.join(path.dirname(f),dest))
+      if(!(file in md))throw Error(f+' → '+file)
+      return `<a href="${url(file)}${hash||''}"`
+    })
+    .replace(/<pre><code class="language-mermaid">([\s\S]*?)<\/code><\/pre>/g,(_,s)=>flow(s.replaceAll('&quot;','"')))
+    .replace(/<h2>(.*?)<\/h2>/g,(_,s)=>{
+      const id='part-'+(heads.length+1)
+      heads.push(a('#'+id,s.replace(/<[^>]*>/g,'')))
+      return `<h2 id="${id}">${s}</h2>`
+    })
+    .replaceAll('<table>','<div class="scroll" tabindex="0" role="region" aria-label="Таблица"><table>').replaceAll('</table>','</table></div>')
+    .replace(/<p>(<a href="https:\/\/esls\.ru\/[^"]+"><img [^\n]+)<\/p>/g,'<div class="photos">$1</div>')
+  if(html.includes('language-mermaid'))throw Error('Diagram not rendered')
+  return {html,heads}
+}
+function side(file,guide) {
+  const row = (f,s)=>a(url(f),esc(s),file===f?'here':'')
+  const nav = guide ? groups.map(([name,i,items])=>`<b>${name}</b>${items.map(([id,s])=>row(doc(id),s)).join('')}`).join('') :
+    `<b>Оборудование</b>${row('catalog/README.md','Все серии')}${families.map(([k,s])=>row(cat(k),s)).join('')}`+
+    (file.startsWith(accessories)?`<b>Крепёж</b>${sections.map(f=>row(f,title(f))).join('')}`:
+    !file.startsWith('catalog/README')?`<b>Модели</b>${list(file.split('/')[1]).map(f=>row(f,title(f).split(' — ')[0])).join('')}`:'')
+  return `<aside class="side"><nav aria-label="В разделе">${nav}</nav></aside>`
+}
+for(const f of data.filter(f=>f!=='README.md')) {
+  const h=title(f), r=url(f).slice(root.length), guide=f.startsWith('docs/'), index=f.endsWith('/README.md')
+  const {html,heads}=render(f)
+  const links=[]
+  if(guide) links.push(a(root+'docs/','Статьи'))
+  else {
+    links.push(f==='catalog/README.md'?'Каталог':a(root+'catalog/','Каталог'))
+    const parts=f.split('/')
+    for(let i=2;i<parts.length;i++) {
+      const parent=parts.slice(0,i).join('/')+'/README.md'
+      const s=i===2?families.find(x=>x[0]===parts[1])?.[1]:title(parent)
+      links.push(f===parent?esc(s):a(url(parent),esc(s)))
+    }
+    if(!index)links.push(esc(h.split(' — ')[0]))
+  }
+  const tools=`<div class="tools"><button data-link>${icon('link')}<span>Скопировать ссылку</span></button><button data-print>${icon('printer')}Печать</button></div>`
+  const filter=f===cat('accessories')?`<label class="filter">${glass}<input type="search" placeholder="Артикул или наименование" aria-label="Фильтр по артикулу или названию"><output></output></label>`:''
+  const inner=filter?html.replace(/(<div class="scroll"[^>]*><table>)(?![\s\S]*<table>)/,filter+'$1'):html
+  const toc=heads.length>1?`<aside class="toc"><b>На этой странице</b>${heads.join('')}</aside>`:''
+  const article=`<div class="wrap">${crumbs(links)}<div class="layout">${side(f,guide)}
+  <article><h1>${esc(h)}</h1>${tools}<div class="prose">${inner}</div>
+  <div class="end">${a(guide?root+'docs/':url(path.posix.join(path.dirname(index?path.dirname(f):f),'README.md')),icon('arrow-left')+(guide?'Все статьи':'К разделу'))}
+  ${a(repo+'/blob/main/'+f,'Открыть в GitHub'+icon('arrow-up-right'))}</div></article>${toc}</div></div>`
+  page(r,h,intro(f),article,guide?'guide':index?'list':'item',f)
+}
+page('404.html','Страница не найдена','Перейдите к поиску по базе знаний ESLS.',`<div class="wrap missing"><p>404</p><h1>Страница не найдена</h1><button class="action" data-search>${glass} Искать в базе знаний</button> ${a(root,'На главную')}</div>`,'missing')
+write('search.json',JSON.stringify(search))
+write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+sitemap.map(u=>'<url><loc>'+esc(u)+'</loc></url>').join('\n')+'</urlset>')
+cpSync('web/assets',out+'assets',{recursive:true})
+const routes = new Set(search.map(item=>item.url))
+if(routes.size!==data.length+1)throw Error('Duplicate route')
+let checked=0
+for(const route of routes){
+  const markup=read(out+route.slice(root.length)+'index.html','utf8')
+  if((markup.match(/<h1>/g)||[]).length!==1||markup.includes('undefined'))throw Error('Invalid page '+route)
+  for(const [,dest] of markup.matchAll(/href="([^"]+)"/g)){
+    if(!dest.startsWith('/')||dest.startsWith(root+'assets/'))continue
+    if(!routes.has(dest.split('#')[0]))throw Error(route+' → '+dest)
+    checked++
+  }
+}
+console.log(routes.size+' pages, '+checked+' internal links checked')
+
