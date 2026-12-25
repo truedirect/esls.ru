@@ -70,7 +70,7 @@ NEPTUN 35 — полочный LCD-экран 35″. Разрешение 2880 �
 
 ## Выбор модели
 
-Для сравнения — [NEPTUN 23](neptun23.md) · [NEPTUN 47](neptun47.md).
+[Сравните три панели NEPTUN](https://esls.ru/catalog/#compare-neptun). Если стойки мешают установке, [NEPTUN 23](neptun23.md) короче на 294,2 мм. Для длинного ряда у [NEPTUN 47](neptun47.md) есть 3840 пикселей по горизонтали, у NEPTUN 35 — 2880.
 
 [Посмотреть видео модели NEPTUN 35](https://esls.ru/price-tags/neptun35/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 

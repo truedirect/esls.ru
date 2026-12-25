@@ -50,8 +50,8 @@
 ## Оборудование для разных макетов
 
 - Для статичной цены на полке сравните [VENUS 21](../catalog/venus/venus21.md) и [VENUS 42](../catalog/venus/venus42.md).
-- Для показа видеороликов у товара изучите [JUPITER 101-1](../catalog/jupiter/jupiter101-1.md). Если покупатели подходят с двух сторон, выберите [JUPITER 101-2](../catalog/jupiter/jupiter101-2.md). Для обеих моделей подготовьте вертикальный макет 800 × 1280 пикселей.
-- Для длинной полосы вдоль выкладки сравните [NEPTUN 23](../catalog/neptun/neptun23.md), [NEPTUN 35](../catalog/neptun/neptun35.md) и [NEPTUN 47](../catalog/neptun/neptun47.md). Готовьте макеты под разрешение каждой панели. Для NEPTUN 23 это 1920 × 158, для NEPTUN 35 — 2880 × 158, для NEPTUN 47 — 3840 × 160 пикселей.
+- [Сравните экраны JUPITER](https://esls.ru/catalog/#compare-jupiter). Для витрины у стены подойдёт [JUPITER 101-1](../catalog/jupiter/jupiter101-1.md), для показа с двух сторон — [JUPITER 101-2](../catalog/jupiter/jupiter101-2.md). Для обеих моделей подготовьте вертикальный макет 800 × 1280 пикселей.
+- [Сравните длину панелей NEPTUN](https://esls.ru/catalog/#compare-neptun) с местом на полке. Подготовьте макет под выбранную модель. Для [NEPTUN 23](../catalog/neptun/neptun23.md) нужны 1920 × 158, для [NEPTUN 35](../catalog/neptun/neptun35.md) — 2880 × 158, для [NEPTUN 47](../catalog/neptun/neptun47.md) — 3840 × 160 пикселей.
 
 Перед внедрением уточните поддержку версии устройства и форматов контента в вашей конфигурации ПО.
 
