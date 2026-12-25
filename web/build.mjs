@@ -130,6 +130,7 @@ function page(route,h,desc,content,kind,source='') {
   write(file,`<!doctype html>
 <html lang="ru" data-root="${root}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+${kind==='home'?'<meta name="google-site-verification" content="sBjtWSUWjGpQgpEF4y-giiqVc6pDdChZIq5eYu8G7AA" />':''}
 <title>${esc(docTitle)}</title><meta name="description" content="${esc(desc)}">
 ${is404?'<meta name="robots" content="noindex">':`<link rel="canonical" href="${esc(canonical)}">`}
 <meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="База знаний ESLS"><meta property="og:type" content="${kind==='guide'?'article':'website'}">
