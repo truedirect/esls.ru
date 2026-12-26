@@ -6,7 +6,13 @@
 
 В [каталоге ESLS](https://esls.ru/catalog/) выберите серию в первом абзаце. Ссылка [VENUS](https://esls.ru/catalog/#series-venus) ведёт к девяти электронным ценникам, [JUPITER](https://esls.ru/catalog/#series-jupiter) — к экранам для витрины, [NEPTUN](https://esls.ru/catalog/#series-neptun) — к панелям вдоль полки. После выбора модели проверьте, как [связать ценник с товаром](https://esls.ru/sigma-retail-manual/#binding).
 
+## Как сравнить соседние модели
+
+В конце карточки откройте ссылку на другую модель той же серии. У [VENUS 29](https://esls.ru/price-tags/venus29/) сравните диагональ с соседними вариантами и проверьте габариты корпуса на своей полке. У [NEPTUN 35](https://esls.ru/price-tags/neptun35/) сравните ширину корпуса, а у [JUPITER 101-2](https://esls.ru/price-tags/jupiter101-2/) проверьте, нужен ли показ с двух сторон прохода.
+
 ## Сколько ценников заказать
+
+Если закупаете [электронные ценники оптом для сети](https://esls.ru/production/#wholesale), сгруппируйте магазины с одинаковой выкладкой и рассчитайте каждый формат отдельно.
 
 Считайте места, где покупатель должен видеть цену. Если на полках 300 товаров и 20 из них дополнительно стоят у кассы, при одном устройстве на каждое место понадобится 320 ценников. В [примере закупки](https://esls.ru/catalog/#purchase) можно перейти к расчётам [цены за штуку](https://esls.ru/questions/cena/), [стоимости ряда](https://esls.ru/questions/raschet-na-polku/) и [бюджета на год](https://esls.ru/questions/stoimost-vnedreniya/#budget-5000).
 
