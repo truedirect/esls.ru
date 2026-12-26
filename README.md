@@ -24,7 +24,7 @@
 - [Четыре задачи в 3D-магазине и расчёт экономии](docs/3d-and-savings.md) для одного магазина и сетей из 5 и 50 магазинов.
 - [Как выбрать электронные ценники для своего бизнеса](docs/sectors.md) — 45 отраслевых решений, демонстрация смены ценника, пилотный проект и запрос расчёта.
 - [С чего начать в магазине у дома и супермаркете](https://esls.ru/#live-gallery). Выберите одну полку для проверки или [сравните три отдела](https://esls.ru/questions/supermarket/).
-- [Как рассчитать цену за штуку](https://esls.ru/questions/cena/) и [бюджет первого года](https://esls.ru/questions/stoimost-vnedreniya/).
+- [Как рассчитать цену за штуку](https://esls.ru/questions/cena/) и [сравнить расходы за первый год на одно место выкладки](https://esls.ru/questions/stoimost-vnedreniya/#budget-result).
 
 ## [Каталог ESLS](catalog/README.md)
 
