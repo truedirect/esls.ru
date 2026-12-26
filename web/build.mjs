@@ -178,8 +178,8 @@ ${a('https://esls.ru/questions/stoimost-vnedreniya/','<h3>Из чего скла
 <section class="block articles"><div class="heading"><h2>Блог ESLS</h2>${a(repo+'/tree/main/blog','Статьи на GitHub'+icon('arrow-up-right'))}</div>
 <p>В статьях на esls.ru есть ссылки на модели с иллюстраций и инструкции по теме.</p>
 <nav aria-label="Рубрики блога ESLS"><ul>
-<li>${a('https://esls.ru/category/technologies/','Технологии')} — как меняется цена на полке.</li>
-<li>${a('https://esls.ru/category/russian-retail/','Российский опыт')} — ответы о проектах трёх сетей.</li>
+<li>${a('https://esls.ru/category/technologies/','Технологии')} — как проверить обмен с 1С, рассчитать бюджет, выбрать размер экрана и спланировать замену батареек.</li>
+<li>${a('https://esls.ru/category/russian-retail/','Российский опыт')} — опыт «Пятёрочки», «Магнита» и «Перекрёстка» и проверка цен в отделе.</li>
 <li>${a('https://esls.ru/category/world-retail/','Мировой опыт')} — США, Франция и Сингапур.</li>
 </ul></nav>
 <div class="reading">${blogLinks}</div></section>
