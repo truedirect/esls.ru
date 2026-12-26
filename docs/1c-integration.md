@@ -80,6 +80,8 @@ flowchart TD
 
 ## Документация для интегратора
 
+Перед обменом проверьте [доступ к API по HTTPS](https://esls.ru/sigma-retail-installation/#requirements) и [состав данных](https://esls.ru/sigma-retail-features/#exchange). После пробной выгрузки [проверьте обновление по MAC-адресу](https://esls.ru/sigma-retail-manual/#monitoring).
+
 - [Характеристики «Сигма-ретейл», разделы 2 и 3.2](https://esls.ru/wp-content/plugins/esls-header/assets/documents/1_SIGMA-RETAIL_Funkcionalnye_harakteristiki.pdf#page=1) — 1С:Астор и возможности обмена.
 - [Инструкция по подключению, разделы 2.2 и 4](https://esls.ru/wp-content/plugins/esls-header/assets/documents/2_SIGMA-RETAIL_Instrukciya_po_ustanovke_dlya_On_premise.pdf#page=1) — сетевые требования и тестовая синхронизация.
 - [API ESLS](https://apidoc.esls.ru/) — описания методов, полей и ответов.

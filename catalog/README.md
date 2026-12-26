@@ -4,7 +4,7 @@
 
 Для цены и условий акции на полке выберите электронную бумагу E Ink. Ценники [VENUS](venus/README.md) сохраняют изображение между обновлениями. Для видеоролика нужен ЖК-экран с постоянным питанием. У витрины рассмотрите [JUPITER](jupiter/README.md), вдоль полки — [NEPTUN](neptun/README.md).
 
-[Сравнить модели в каталоге ESLS](https://esls.ru/catalog/)
+В [каталоге ESLS](https://esls.ru/catalog/) выберите серию в первом абзаце. Ссылка [VENUS](https://esls.ru/catalog/#series-venus) ведёт к девяти электронным ценникам, [JUPITER](https://esls.ru/catalog/#series-jupiter) — к экранам для витрины, [NEPTUN](https://esls.ru/catalog/#series-neptun) — к панелям вдоль полки. После выбора модели проверьте, как [связать ценник с товаром](https://esls.ru/sigma-retail-manual/#binding).
 
 ## Сравнение размеров и ракурсов
 
