@@ -45,4 +45,8 @@ flowchart TD
 
 Для короткого названия и цены посмотрите квадратный экран [VENUS 15](../catalog/venus/venus15.md). Если на полке важно различать фасовки, сравните вытянутые [VENUS 35](../catalog/venus/venus35.md) и [VENUS 37](../catalog/venus/venus37.md). У них одинаковое разрешение, но разные габариты корпуса. Для карточки товара с несколькими строками характеристик рассмотрите [VENUS 42](../catalog/venus/venus42.md).
 
+## Как проверить выбор на одной полке
+
+Начните с [одного отдела супермаркета](https://esls.ru/questions/supermarket/). Для узких упаковок примерьте [VENUS 21](https://esls.ru/price-tags/venus21/), для длинных названий — [VENUS 29](https://esls.ru/price-tags/venus29/). Сверьте цену в основном ряду и на промостойке [при запуске и завершении акции](https://esls.ru/questions/smena-ceny/). Запишите время и число расхождений по [плану пилота](https://esls.ru/cases-example/#launch).
+
 [Привязать ценник к товару](product-binding.md) · [Проверить переоценку](price-check.md) · [К оглавлению](../README.md)
