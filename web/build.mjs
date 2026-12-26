@@ -176,7 +176,7 @@ ${a('https://esls.ru/questions/cena/','<h3>Как рассчитать цену 
 ${a('https://esls.ru/questions/stoimost-vnedreniya/','<h3>Из чего складывается бюджет первого года</h3><p>Добавьте 200 мест к учебной смете на 5 000 товаров и проверьте, как изменятся затраты.</p>')}
 </div></section>
 <section class="block articles"><div class="heading"><h2>Блог ESLS</h2>${a(repo+'/tree/main/blog','Статьи на GitHub'+icon('arrow-up-right'))}</div>
-<p>В статьях на esls.ru есть ссылки на модели с иллюстраций и инструкции по теме.</p>
+<p>${a('https://esls.ru/blog/','Открыть все статьи на esls.ru'+go)} В блоге можно искать по теме и переходить к моделям и инструкциям.</p>
 <nav aria-label="Рубрики блога ESLS"><ul>
 <li>${a('https://esls.ru/category/technologies/','Технологии')} — как проверить обмен с 1С, рассчитать бюджет, выбрать размер экрана и спланировать замену батареек.</li>
 <li>${a('https://esls.ru/category/russian-retail/','Российский опыт')} — опыт «Пятёрочки», «Магнита» и «Перекрёстка» и проверка цен в отделе.</li>
