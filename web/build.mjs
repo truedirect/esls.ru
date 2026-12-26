@@ -178,7 +178,7 @@ ${a('https://esls.ru/questions/stoimost-vnedreniya/#budget-result','<h3>Скол
 <section class="block articles"><div class="heading"><h2>Блог ESLS</h2>${a(repo+'/tree/main/blog','Статьи на GitHub'+icon('arrow-up-right'))}</div>
 <p>${a('https://esls.ru/blog/','Открыть все статьи на esls.ru'+go)} В блоге можно искать по теме и переходить к моделям и инструкциям.</p>
 <nav aria-label="Рубрики блога ESLS"><ul>
-<li>${a('https://esls.ru/category/technologies/','Технологии')} — как проверить обмен с 1С, рассчитать бюджет, выбрать размер экрана и спланировать замену батареек.</li>
+<li>${a('https://esls.ru/category/technologies/','Технологии')} — как проверить обмен с 1С, подобрать экран и крепление, сравнить расходы и оценить окупаемость.</li>
 <li>${a('https://esls.ru/category/russian-retail/','Российский опыт')} — опыт «Пятёрочки», «Магнита» и «Перекрёстка» и проверка цен в отделе.</li>
 <li>${a('https://esls.ru/category/world-retail/','Мировой опыт')} — США, Франция и Сингапур.</li>
 </ul></nav>
