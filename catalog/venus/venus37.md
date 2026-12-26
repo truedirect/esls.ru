@@ -4,7 +4,7 @@
 
 VENUS 37 — электронный ценник 3,7″. Разрешение 184 × 384 пикселей. Ширина и высота по чертежу — 104,1 × 58,11 мм.
 
-[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+[Вращение и цвет корпуса VENUS](https://esls.ru/catalog/#venus-3d) · [Фото и видео из магазинов](https://esls.ru/catalog/#store-scenes)
 
 <a href="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus37-01.png"><img src="https://esls.ru/wp-content/plugins/esls-venus/assets/images/venus37-01.png" width="260" alt="VENUS 37"></a> <a href="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus37.svg"><img src="https://esls.ru/wp-content/plugins/esls-header/assets/improvements/media/venus37.svg" width="260" alt="Пример оформления экрана VENUS 37"></a>
 

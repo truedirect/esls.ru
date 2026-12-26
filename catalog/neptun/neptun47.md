@@ -4,7 +4,7 @@
 
 NEPTUN 47 — полочный LCD-экран 47″. Разрешение 3840 × 160 пикселей. Габариты — 1209 × 62,9 × 15,5 мм.
 
-[Вращение и цвет корпуса NEPTUN](https://esls.ru/catalog/#neptun-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+[Вращение и цвет корпуса NEPTUN](https://esls.ru/catalog/#neptun-3d) · [Фото и видео из магазинов](https://esls.ru/catalog/#store-scenes)
 
 <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun47/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun47/product__img01.png" width="420" alt="NEPTUN 47"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun47/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun47/product__img02.png" width="420" alt="NEPTUN 47 · вид 2"></a>
 

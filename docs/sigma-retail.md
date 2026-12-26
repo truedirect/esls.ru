@@ -58,8 +58,8 @@
 ## Где посмотреть функции
 
 - [«Сигма-ретейл» на сайте ESLS](https://esls.ru/sigma-retail/) — демонстрация смены цены.
-- [Функциональные характеристики, разделы 3.1–3.6](https://esls.ru/wp-content/themes/esls/assets/file/1_SIGMA-RETAIL_Funkcionalnye_harakteristiki.pdf#page=1) — оборудование, шаблоны и права пользователей.
-- [Руководство пользователя, разделы 2–4](https://esls.ru/wp-content/themes/esls/assets/file/3_SIGMA-RETAIL_Instrukciya_po_ekspluatacii.pdf#page=3) — карточки товаров, журналы, карта магазина и список устройств.
-- [Подключение облачной версии, разделы 1–2](https://esls.ru/wp-content/themes/esls/assets/file/2_SIGMA-RETAIL_Instrukciya_po_ustanovke_dlya_On_premise.pdf#page=1) — размещение сервиса и требования к магазину.
+- [Функциональные характеристики, разделы 3.1–3.6](https://esls.ru/wp-content/plugins/esls-header/assets/documents/1_SIGMA-RETAIL_Funkcionalnye_harakteristiki.pdf#page=1) — оборудование, шаблоны и права пользователей.
+- [Руководство пользователя, разделы 2–4](https://esls.ru/wp-content/plugins/esls-header/assets/documents/3_SIGMA-RETAIL_Instrukciya_po_ekspluatacii.pdf#page=3) — карточки товаров, журналы, карта магазина и список устройств.
+- [Подключение облачной версии, разделы 1–2](https://esls.ru/wp-content/plugins/esls-header/assets/documents/2_SIGMA-RETAIL_Instrukciya_po_ustanovke_dlya_On_premise.pdf#page=1) — размещение сервиса и требования к магазину.
 
 [Интеграция с 1С](1c-integration.md) · [Проверка переоценки](price-check.md) · [Регистрация ПО](software-registration.md) · [К оглавлению](../README.md)

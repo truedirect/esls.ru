@@ -8,7 +8,7 @@
 
 После настройки обмена «Сигма-ретейл» принимает данные из 1С и формирует изображение цены по шаблону. Проверьте [привязку ценника к товару](product-binding.md) до отправки обновления.
 
-**Какая конфигурация поддерживается?** В [функциональных характеристиках ESLS](https://esls.ru/wp-content/themes/esls/assets/file/1_SIGMA-RETAIL_Funkcionalnye_harakteristiki.pdf#page=1) прямо указана **1С:Астор**. Модуль интеграции с учётными системами поддерживает двусторонний обмен и выгрузку по расписанию. Можно синхронизировать номенклатуру, цены, акции и остатки. Для другой конфигурации или доработанной базы 1С состав обмена и объём настройки нужно согласовать с ESLS.
+**Какая конфигурация поддерживается?** В [функциональных характеристиках ESLS](https://esls.ru/wp-content/plugins/esls-header/assets/documents/1_SIGMA-RETAIL_Funkcionalnye_harakteristiki.pdf#page=1) прямо указана **1С:Астор**. Модуль интеграции с учётными системами поддерживает двусторонний обмен и выгрузку по расписанию. Можно синхронизировать номенклатуру, цены, акции и остатки. Для другой конфигурации или доработанной базы 1С состав обмена и объём настройки нужно согласовать с ESLS.
 
 ## 1. Определите, откуда брать цену
 
@@ -80,9 +80,9 @@ flowchart TD
 
 ## Документация для интегратора
 
-- [Характеристики «Сигма-ретейл», разделы 2 и 3.2](https://esls.ru/wp-content/themes/esls/assets/file/1_SIGMA-RETAIL_Funkcionalnye_harakteristiki.pdf#page=1) — 1С:Астор и возможности обмена.
-- [Инструкция по подключению, разделы 2.2 и 4](https://esls.ru/wp-content/themes/esls/assets/file/2_SIGMA-RETAIL_Instrukciya_po_ustanovke_dlya_On_premise.pdf#page=1) — сетевые требования и тестовая синхронизация.
+- [Характеристики «Сигма-ретейл», разделы 2 и 3.2](https://esls.ru/wp-content/plugins/esls-header/assets/documents/1_SIGMA-RETAIL_Funkcionalnye_harakteristiki.pdf#page=1) — 1С:Астор и возможности обмена.
+- [Инструкция по подключению, разделы 2.2 и 4](https://esls.ru/wp-content/plugins/esls-header/assets/documents/2_SIGMA-RETAIL_Instrukciya_po_ustanovke_dlya_On_premise.pdf#page=1) — сетевые требования и тестовая синхронизация.
 - [API ESLS](https://apidoc.esls.ru/) — описания методов, полей и ответов.
-- [Руководство пользователя, раздел 3](https://esls.ru/wp-content/themes/esls/assets/file/3_SIGMA-RETAIL_Instrukciya_po_ekspluatacii.pdf#page=5) — журналы запросов, выгрузок и задач обновления.
+- [Руководство пользователя, раздел 3](https://esls.ru/wp-content/plugins/esls-header/assets/documents/3_SIGMA-RETAIL_Instrukciya_po_ekspluatacii.pdf#page=5) — журналы запросов, выгрузок и задач обновления.
 
 [Преимущества «Сигма-ретейл»](sigma-retail.md) · [К оглавлению](../README.md)

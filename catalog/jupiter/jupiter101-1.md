@@ -4,7 +4,7 @@
 
 JUPITER 101-1 — односторонний экран TFT LCD 10,1″ для показа цены, QR-кода и видео рядом с товаром. Угол обзора — 178°. Толщина корпуса — 12,6 мм.
 
-[Вращение и цвет корпуса JUPITER](https://esls.ru/catalog/#jupiter-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+[Вращение и цвет корпуса JUPITER](https://esls.ru/catalog/#jupiter-3d) · [Фото и видео из магазинов](https://esls.ru/catalog/#store-scenes)
 
 <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img01.png" width="260" alt="JUPITER 101-1"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img02.png" width="260" alt="JUPITER 101-1 · вид 2"></a>
 

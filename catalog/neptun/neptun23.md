@@ -4,7 +4,7 @@
 
 NEPTUN 23 — полочный LCD-экран 23,1″. Разрешение 1920 × 158 пикселей. Габариты — 597,4 × 60,4 × 15 мм.
 
-[Вращение и цвет корпуса NEPTUN](https://esls.ru/catalog/#neptun-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+[Вращение и цвет корпуса NEPTUN](https://esls.ru/catalog/#neptun-3d) · [Фото и видео из магазинов](https://esls.ru/catalog/#store-scenes)
 
 <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun23/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun23/product__img01.png" width="420" alt="NEPTUN 23"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun23/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/neptun/neptun23/product__img02.png" width="420" alt="NEPTUN 23 · вид 2"></a>
 

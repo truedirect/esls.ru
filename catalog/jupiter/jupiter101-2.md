@@ -4,7 +4,7 @@
 
 JUPITER 101-2 — двусторонний LCD-экран 10,1″. Разрешение 800 × 1280 пикселей. Ширина корпуса — 155 мм, высота — 242 мм, толщина — 12,6 мм.
 
-[Вращение и цвет корпуса JUPITER](https://esls.ru/catalog/#jupiter-3d) · [Примеры в магазине](https://esls.ru/catalog/#store-scenes)
+[Вращение и цвет корпуса JUPITER](https://esls.ru/catalog/#jupiter-3d) · [Фото и видео из магазинов](https://esls.ru/catalog/#store-scenes)
 
 <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png" width="260" alt="JUPITER 101-2"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png" width="260" alt="JUPITER 101-2 · вид 2"></a>
 
