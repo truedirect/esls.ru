@@ -162,6 +162,7 @@ const home = `<section class="hero"><div class="wrap spotlight"><div class="welc
 <div class="wrap"><section class="block"><div class="heading"><h2>Каталог оборудования</h2>${a(root+'catalog/','Весь каталог'+go)}</div>${cards}</section>
 <section class="block articles"><div class="heading"><h2>Статьи и инструкции</h2>${a(root+'docs/','Все статьи'+go)}</div>${library()}</section>
 <section class="block articles"><div class="heading"><h2>Практические примеры для магазина</h2>${a('https://esls.ru/questions/','Поиск по вопросам'+go)}</div>
+<p>Для пробной установки ${a(root+'catalog/venus/venus29/','сверьте размеры VENUS 29')} с полкой, ${a(root+'docs/sigma-retail/','проверьте цену на двух выкладках')} и ${a(root+'docs/production/','сравните расходы за первый год')}.</p>
 <div class="reading">
 ${a('https://esls.ru/#live-gallery','<h3>С чего начать в магазине у дома</h3><p>Выберите одну полку и посмотрите, как разместить ценники на двух выкладках одного товара.</p>')}
 ${a('https://esls.ru/questions/supermarket/','<h3>Как выбрать ценник для супермаркета</h3><p>Проверьте, поместятся ли десять ценников на полке 80 см. Возьмите пример заявки на образец с креплением.</p>')}
@@ -253,6 +254,9 @@ cpSync('web/assets',out+'assets',{recursive:true})
 const routes = new Set(search.map(item=>item.url))
 if(routes.size!==data.length+1)throw Error('Duplicate route')
 const titles = new Set(), descriptions = new Set(), edges = new Map()
+const mapped = new Set(sitemap)
+if (mapped.size!==routes.size || sitemap.length!==routes.size) throw Error('Duplicate or missing sitemap entries')
+const navigation = new Map()
 let checked=0
 for(const route of routes){
   const markup=read(out+route.slice(root.length)+'index.html','utf8')
@@ -263,6 +267,15 @@ for(const route of routes){
     set.add(value)
   }
   if(!markup.includes('rel="canonical" href="'+base+'/'+route.slice(root.length)+'"')||markup.includes('content="noindex"'))throw Error('Invalid canonical or robots '+route)
+  if (!mapped.has(base+'/'+route.slice(root.length))) throw Error('Missing sitemap entry '+route)
+  const links = new Set()
+  for (const [,href] of markup.matchAll(/<a\b[^>]*\shref="([^"]+)"/gi)) {
+    const dest = new URL(href.replaceAll('&amp;', '&'), base+'/'+route.slice(root.length))
+    if (dest.hostname==='esls.ru' && dest.pathname==='/3dworld/' && dest.searchParams.has('scene'))
+      throw Error('Legacy scene link on '+route)
+    if (dest.origin===new URL(base).origin && routes.has(dest.pathname)) links.add(dest.pathname)
+  }
+  navigation.set(route,links)
   const body=markup.match(/<div class="prose">([\s\S]*?)<div class="end">/)?.[1]||''
   edges.set(route,new Set([...body.matchAll(/href="([^"]+)"/g)].map(m=>m[1])))
   for(const [,dest] of markup.matchAll(/href="([^"]+)"/g)){
@@ -272,14 +285,25 @@ for(const route of routes){
     checked++
   }
 }
+// A route listed only in the sitemap or search index cannot be reached via the HTML menu.
+const reachable = new Set([root])
+for (const route of reachable) for (const dest of navigation.get(route)) reachable.add(dest)
+for (const route of routes) if (!reachable.has(route)) throw Error('Unlinked from home '+route)
+console.log(reachable.size+' routes reachable from home and present in sitemap')
 const guides = search.filter(p=>p.group==='Статья')
 const products = data.filter(f=>f.startsWith('catalog/')&&!f.endsWith('/README.md')).map(url)
+function hasProduct(node) {
+  if (!node || typeof node!=='object') return false
+  const types = [].concat(node['@type'] || [])
+  return types.some(t=>/(^|[:/])(Product|ProductGroup|IndividualProduct|ProductModel)\/?$/.test(t)) ||
+    Object.values(node).some(hasProduct)
+}
 for(const product of products){
   const html=read(out+product.slice(root.length)+'index.html','utf8')
   const json=html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1]
   const graph=JSON.parse(json)['@graph']
   const pages=graph.filter(node=>node['@type']==='WebPage')
-  if(pages.length!==1||!pages[0].about?.name||graph.some(node=>node['@type']==='Product'))
+  if(pages.length!==1||!pages[0].about?.name||hasProduct(graph))
     throw Error('Expected a reference page for '+product)
   if(!guides.some(g=>edges.get(g.url).has(product)&&edges.get(product).has(g.url)))
     throw Error('Missing two-way article link for '+product)
