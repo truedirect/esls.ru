@@ -103,20 +103,15 @@ function page(route,h,desc,content,kind,source='') {
   if (!is404) sitemap.push(canonical)
   const docTitle = route ? (h.includes('ESLS') ? h : h+' · ESLS') : 'Электронные ценники для магазинов — база знаний ESLS'
   const file = route+(is404?'':'index.html')
-  const structured = { '@type':kind==='guide'?'TechArticle':kind==='item'?'Product':kind==='home'?'WebSite':'CollectionPage',name:h,url:canonical,description:desc,inLanguage:'ru'}
+  const structured = { '@type':kind==='guide'?'TechArticle':kind==='item'?'WebPage':kind==='home'?'WebSite':'CollectionPage',name:h,url:canonical,description:desc,inLanguage:'ru'}
   if(kind==='item') {
     const img=md[source].match(/<img src="([^"]+)"/)
     if(img) structured.image=img[1]
-    structured.brand={'@type':'Brand',name:'ESLS'}
+    // The price shown on a display belongs to the sample goods, not the device.
     const sku=md[source].match(/^\| Артикул \| ([^|]+) \|/m)
-    if(sku) structured.sku=sku[1].trim()
-    else structured.model=h.split(' — ')[0]
-    structured.category=title(path.posix.join(path.posix.dirname(source),'README.md'))
-    structured.additionalProperty=Array.from(md[source].matchAll(/^\| ([^|]+?) \| ([^|]+?) \|$/gm))
-      .filter(([,key])=>/^(Разрешение|Габариты.*|Размеры.*|Материал|Цвет|Основание|Доступные размеры|Размер|Питание|Толщина|Угол обзора|Беспроводная связь|Ширина и высота по чертежу)$/.test(key))
-      .map(([,name,value])=>({'@type':'PropertyValue',name,value:plain(value)}))
-    if(!structured.additionalProperty.length)delete structured.additionalProperty
-    delete structured.inLanguage
+    structured.about={'@type':'Thing',name:h.split(' — ')[0]}
+    if(sku) structured.about.identifier=plain(sku[1].trim())
+    structured.publisher={'@type':'Organization',name:'ESLS',url:'https://esls.ru/'}
   }
   if(kind==='guide') {
     structured.headline=h
@@ -279,6 +274,12 @@ for(const route of routes){
 const guides = search.filter(p=>p.group==='Статья')
 const products = data.filter(f=>f.startsWith('catalog/')&&!f.endsWith('/README.md')).map(url)
 for(const product of products){
+  const html=read(out+product.slice(root.length)+'index.html','utf8')
+  const json=html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1]
+  const graph=JSON.parse(json)['@graph']
+  const pages=graph.filter(node=>node['@type']==='WebPage')
+  if(pages.length!==1||!pages[0].about?.name||graph.some(node=>node['@type']==='Product'))
+    throw Error('Expected a reference page for '+product)
   if(!guides.some(g=>edges.get(g.url).has(product)&&edges.get(product).has(g.url)))
     throw Error('Missing two-way article link for '+product)
 }
