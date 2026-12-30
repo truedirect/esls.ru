@@ -35,7 +35,7 @@ const groups = [
   ['Основы технологии','book-open',[
     ['how-it-works','Как работают электронные ценники'],
     ['why-esls','Преимущества ESLS для магазина'],
-    ['3d-and-savings','3D-магазин и расчёт экономии'],
+    ['3d-and-savings','Переоценка и экономия'],
     ['sectors','Решения по отраслям'],
     ['production','Производство и заказы OEM']
   ]],
@@ -170,7 +170,7 @@ ${a(root+'catalog/','<h3>Чем отличаются электронная бу
 ${a('https://esls.ru/retail-media/#campaign','<h3>Как проверить начало и конец акции на кофе</h3><p>Переключите время показа и сравните объявление со скидкой на ценнике.</p>')}
 ${a('https://esls.ru/questions/cena/','<h3>Как рассчитать цену за штуку</h3><p>Введите количество и стоимость партии. В черновик письма можно добавить только количество.</p>')}
 ${a('https://esls.ru/questions/stoimost-vnedreniya/#budget-result','<h3>Сколько стоит одно место на полке</h3><p>Сравните расходы на запуск и первый год в учебной смете на 5 000 мест. Добавьте 200 мест и проверьте, как изменится средняя стоимость.</p>')}
-${a(root+'docs/3d-and-savings/','<h3>Как найти товар по световому сигналу</h3><p>Откройте поиск по LED в 3D-магазине и поделитесь сценой с коллегой.</p>')}
+${a(root+'docs/3d-and-savings/','<h3>Как проверить смену цены</h3><p>Сравните две выкладки кофе и оцените, сколько времени займёт проверка цен на полке.</p>')}
 ${a('https://esls.ru/pricing/','<h3>Как запросить расчёт</h3><p>Начните с одного отдела или пришлите готовое предложение для сравнения.</p>')}
 ${a('https://esls.ru/cases-example/#results','<h3>Как измерить эффект</h3><p>Сравните время и расходы на печать для 100 замен на полке.</p>')}
 </div></section>
@@ -271,8 +271,8 @@ for(const route of routes){
   const links = new Set()
   for (const [,href] of markup.matchAll(/<a\b[^>]*\shref="([^"]+)"/gi)) {
     const dest = new URL(href.replaceAll('&amp;', '&'), base+'/'+route.slice(root.length))
-    if (dest.hostname==='esls.ru' && dest.pathname==='/3dworld/' && dest.searchParams.has('scene'))
-      throw Error('Legacy scene link on '+route)
+    if (dest.hostname==='esls.ru' && /^\/(?:3dworld|3d-store)(?:\/|$)/i.test(dest.pathname))
+      throw Error('Retired store link on '+route)
     if (dest.origin===new URL(base).origin && routes.has(dest.pathname)) links.add(dest.pathname)
   }
   navigation.set(route,links)
