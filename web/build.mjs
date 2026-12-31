@@ -162,6 +162,8 @@ const home = `<section class="hero"><div class="wrap spotlight"><div class="welc
 <div class="wrap"><section class="block"><div class="heading"><h2>Каталог оборудования</h2>${a(root+'catalog/','Весь каталог'+go)}</div>${cards}</section>
 <section class="block articles"><div class="heading"><h2>Статьи и инструкции</h2>${a(root+'docs/','Все статьи'+go)}</div>${library()}</section>
 <section class="block articles"><div class="heading"><h2>Практические примеры для магазина</h2>${a('https://esls.ru/questions/','Поиск по вопросам'+go)}</div>
+<p>На участке полки шириной 90 мм ${a('https://esls.ru/price-tags/venus26/','VENUS 26')} занимает 85 мм. Для ${a('https://esls.ru/price-tags/venus29/','VENUS 29')} шириной 91,5 мм не хватит 1,5 мм даже без держателя. ${a('https://esls.ru/questions/kupit/','Как заказать образец для примерки')}</p>
+<p>Для ${a('https://esls.ru/retail-media/','рекламы в магазине')} у стены достаточно одного экрана ${a('https://esls.ru/price-tags/jupiter101-1/','JUPITER 101')}. На острове между двумя проходами используйте двусторонний экран ${a('https://esls.ru/price-tags/jupiter101-2/','JUPITER 102')}.</p>
 <p>Для пробной установки ${a(root+'catalog/venus/venus29/','сверьте размеры VENUS 29')} с полкой, ${a(root+'docs/sigma-retail/','проверьте цену на двух выкладках')} и ${a(root+'docs/production/','сравните расходы за первый год')}.</p>
 <div class="reading">
 ${a('https://esls.ru/#live-gallery','<h3>С чего начать в магазине у дома</h3><p>Выберите одну полку и посмотрите, как разместить ценники на двух выкладках одного товара.</p>')}

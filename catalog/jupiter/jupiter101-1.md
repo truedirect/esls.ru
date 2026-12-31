@@ -1,20 +1,20 @@
-# JUPITER 101-1 — LCD-экран 10,1″
+# JUPITER 101 — LCD-экран 10,1″
 
 [Каталог ESLS](../README.md) / [Полноцветные экраны JUPITER](README.md)
 
-JUPITER 101-1 — односторонний экран TFT LCD 10,1″ для показа цены, QR-кода и видео рядом с товаром. Угол обзора — 178°. Толщина корпуса — 12,6 мм.
+JUPITER 101 — односторонний экран TFT LCD 10,1″ для показа цены, QR-кода и видео рядом с товаром. Угол обзора — 178°. Толщина корпуса — 12,6 мм.
 
 [Вращение и цвет корпуса JUPITER](https://esls.ru/catalog/#jupiter-3d) · [Фото и видео из магазинов](https://esls.ru/catalog/#store-scenes)
 
-<a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img01.png" width="260" alt="JUPITER 101-1"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img02.png" width="260" alt="JUPITER 101-1 · вид 2"></a>
+<a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img01.png" width="260" alt="JUPITER 101"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-1/product__img02.png" width="260" alt="JUPITER 101 · вид 2"></a>
 
 ## Для видеопрезентации товара
 
-На прилавке рядом с демонстрационным образцом можно чередовать видеоролик, карточку с ценой и QR-код с подробным описанием. Если покупатели подходят с двух сторон, сравните эту модель с двусторонней JUPITER 101-2.
+На прилавке рядом с демонстрационным образцом можно чередовать видеоролик, карточку с ценой и QR-код с подробным описанием. Если покупатели подходят с двух сторон, сравните эту модель с двусторонней JUPITER 102.
 
 ## Что показывает экран
 
-JUPITER 101-1 воспроизводит видео и последовательности изображений. В макете можно разместить текст, цены и QR-коды. Wi-Fi позволяет обновлять материалы по сети. На пробном запуске проверьте, хватает ли времени прочитать цену и отсканировать код до смены кадра.
+JUPITER 101 воспроизводит видео и последовательности изображений. В макете можно разместить текст, цены и QR-коды. Wi-Fi позволяет обновлять материалы по сети. На пробном запуске проверьте, хватает ли времени прочитать цену и отсканировать код до смены кадра.
 
 ## Характеристики
 
@@ -47,12 +47,18 @@ JUPITER 101-1 воспроизводит видео и последовател�
 
 ## Выбор модели
 
-Посмотрите [ориентировочную цену JUPITER 101-1 с НДС](https://esls.ru/questions/cena/#model-prices). Для расчёта партии в [карточке устройства](https://esls.ru/price-tags/jupiter101-1/) нажмите «Запросить расчёт». Укажите число витрин и с какой стороны покупатели видят экран.
+Посмотрите [ориентировочную цену JUPITER 101 с НДС](https://esls.ru/questions/cena/#model-prices). Для расчёта партии в [карточке устройства](https://esls.ru/price-tags/jupiter101-1/) нажмите «Запросить расчёт». Укажите число витрин и с какой стороны покупатели видят экран.
 
-[Сравните две модели JUPITER в одном масштабе](https://esls.ru/catalog/#compare-jupiter). Если со второй стороны стойки тоже есть проход, рассмотрите [JUPITER 101-2](jupiter101-2.md). Он занимает столько же места и показывает предложение с обеих сторон.
+[Сравните две модели JUPITER в одном масштабе](https://esls.ru/catalog/#compare-jupiter). Если со второй стороны стойки тоже есть проход, рассмотрите [JUPITER 102](jupiter101-2.md). Он занимает столько же места и показывает предложение с обеих сторон.
 
-[Посмотреть видео модели JUPITER 101-1](https://esls.ru/price-tags/jupiter101-1/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
+[Посмотреть видео модели JUPITER 101](https://esls.ru/price-tags/jupiter101-1/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Обзор 360°](https://esls.ru/price-tags/jupiter101-1/?case=black&angle=45) открывает модель под углом 45°. Поверните модель и выберите цвет для просмотра. В каталоге указан чёрный корпус. Возможность заказа другого цвета уточните у ESLS. Чтобы поделиться ракурсом, скопируйте адрес страницы.
 
-[Карточка JUPITER 101-1 на esls.ru](https://esls.ru/price-tags/jupiter101-1/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20JUPITER%20101-1) · [Крепёж и аксессуары](../accessories/README.md)
+[Карточка JUPITER 101 на esls.ru](https://esls.ru/price-tags/jupiter101-1/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20JUPITER%20101) · [Крепёж и аксессуары](../accessories/README.md)
+
+## Как проверить образец перед заказом
+
+Подойдите к витрине со стороны очереди. Проверьте, не закрывает ли держатель цену и не мешает ли кабель открыть дверцу.
+
+Ориентир для десяти устройств с НДС на 30.12.2026 — 39 200 ₽ без креплений и монтажа. [Сравнить стоимость партий](https://esls.ru/catalog/#batch-prices).

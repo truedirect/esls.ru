@@ -64,7 +64,7 @@
 ## Оборудование для разных макетов
 
 - Для статичной цены на полке сравните [VENUS 21](../catalog/venus/venus21.md) и [VENUS 42](../catalog/venus/venus42.md).
-- [Сравните экраны JUPITER](https://esls.ru/catalog/#compare-jupiter). Для витрины у стены подойдёт [JUPITER 101-1](../catalog/jupiter/jupiter101-1.md), для показа с двух сторон — [JUPITER 101-2](../catalog/jupiter/jupiter101-2.md). Для обеих моделей подготовьте вертикальный макет 800 × 1280 пикселей.
+- [Сравните экраны JUPITER](https://esls.ru/catalog/#compare-jupiter). Для витрины у стены подойдёт [JUPITER 101](../catalog/jupiter/jupiter101-1.md), для показа с двух сторон — [JUPITER 102](../catalog/jupiter/jupiter101-2.md). Для обеих моделей подготовьте вертикальный макет 800 × 1280 пикселей.
 - [Сравните длину панелей NEPTUN](https://esls.ru/catalog/#compare-neptun) с местом на полке. Подготовьте макет под выбранную модель. Для [NEPTUN 23](../catalog/neptun/neptun23.md) нужны 1920 × 158, для [NEPTUN 35](../catalog/neptun/neptun35.md) — 2880 × 158, для [NEPTUN 47](../catalog/neptun/neptun47.md) — 3840 × 160 пикселей.
 
 Перед внедрением уточните поддержку версии устройства и форматов контента в вашей конфигурации ПО.
@@ -89,3 +89,7 @@
 - [Подключение облачной версии, разделы 1–2](https://esls.ru/wp-content/plugins/esls-header/assets/documents/2_SIGMA-RETAIL_Instrukciya_po_ustanovke_dlya_On_premise.pdf#page=1) — размещение сервиса и требования к магазину.
 
 [Интеграция с 1С](1c-integration.md) · [Проверка переоценки](price-check.md) · [Регистрация ПО](software-registration.md) · [К оглавлению](../README.md)
+
+## Сведения о разработчике
+
+[Презентация «Сигма-ретейл» на Инвестиционном дне КРИТБИ и публикации СМИ](https://esls.ru/sigma-retail/#press). Для проекта с 1С проверьте обмен на тестовой выкладке и заранее согласуйте, кто отвечает за восстановление после сбоя.

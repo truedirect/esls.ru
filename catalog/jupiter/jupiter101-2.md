@@ -1,12 +1,12 @@
-# JUPITER 101-2 — двусторонний LCD-экран 10,1″
+# JUPITER 102 — двусторонний LCD-экран 10,1″
 
 [Каталог ESLS](../README.md) / [Полноцветные экраны JUPITER](README.md)
 
-JUPITER 101-2 — двусторонний LCD-экран 10,1″. Разрешение 800 × 1280 пикселей. Ширина корпуса — 155 мм, высота — 242 мм, толщина — 12,6 мм.
+JUPITER 102 — двусторонний LCD-экран 10,1″. Разрешение 800 × 1280 пикселей. Ширина корпуса — 155 мм, высота — 242 мм, толщина — 12,6 мм.
 
 [Вращение и цвет корпуса JUPITER](https://esls.ru/catalog/#jupiter-3d) · [Фото и видео из магазинов](https://esls.ru/catalog/#store-scenes)
 
-<a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png" width="260" alt="JUPITER 101-2"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png" width="260" alt="JUPITER 101-2 · вид 2"></a>
+<a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img01.png" width="260" alt="JUPITER 102"></a> <a href="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png"><img src="https://esls.ru/wp-content/themes/esls/assets/content/product/jupiter/jupiter101-2/product__img02.png" width="260" alt="JUPITER 102 · вид 2"></a>
 
 ## Для витрин с обзором с двух сторон
 
@@ -14,7 +14,7 @@ JUPITER 101-2 — двусторонний LCD-экран 10,1″. Разреш�
 
 ## Что показывает экран
 
-JUPITER 101-2 воспроизводит видео и последовательности изображений. В макете можно разместить текст, цены и QR-коды. Wi-Fi позволяет обновлять материалы по сети. На пробном запуске проверьте, хватает ли времени прочитать цену и отсканировать код до смены кадра.
+JUPITER 102 воспроизводит видео и последовательности изображений. В макете можно разместить текст, цены и QR-коды. Wi-Fi позволяет обновлять материалы по сети. На пробном запуске проверьте, хватает ли времени прочитать цену и отсканировать код до смены кадра.
 
 ## Характеристики
 
@@ -60,12 +60,18 @@ JUPITER 101-2 воспроизводит видео и последовател�
 
 ## Выбор модели
 
-Посмотрите [ориентировочную цену JUPITER 101-2 с НДС](https://esls.ru/questions/cena/#model-prices). Для расчёта партии в [карточке устройства](https://esls.ru/price-tags/jupiter101-2/) нажмите «Запросить расчёт». Укажите количество двусторонних устройств и свободную высоту для подвеса.
+Посмотрите [ориентировочную цену JUPITER 102 с НДС](https://esls.ru/questions/cena/#model-prices). Для расчёта партии в [карточке устройства](https://esls.ru/price-tags/jupiter101-2/) нажмите «Запросить расчёт». Укажите количество двусторонних устройств и свободную высоту для подвеса.
 
-[Сравните обе модели JUPITER](https://esls.ru/catalog/#compare-jupiter). Для витрины у стены достаточно [JUPITER 101-1](jupiter101-1.md). При той же площади лицевого экрана эта модель весит 416 ± 5 г, а JUPITER 101-2 — 508 ± 5 г.
+[Сравните обе модели JUPITER](https://esls.ru/catalog/#compare-jupiter). Для витрины у стены достаточно [JUPITER 101](jupiter101-1.md). При той же площади лицевого экрана эта модель весит 416 ± 5 г, а JUPITER 102 — 508 ± 5 г.
 
-[Посмотреть видео модели JUPITER 101-2](https://esls.ru/price-tags/jupiter101-2/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
+[Посмотреть видео модели JUPITER 102](https://esls.ru/price-tags/jupiter101-2/?view=volume). Для монтажа сверьте размеры с чертежом конкретной версии корпуса.
 
 [Обзор 360°](https://esls.ru/price-tags/jupiter101-2/?case=black&angle=45) открывает модель под углом 45°. Поверните модель и выберите цвет для просмотра. В каталоге указан чёрный корпус. Возможность заказа другого цвета уточните у ESLS. Чтобы поделиться ракурсом, скопируйте адрес страницы.
 
-[Карточка JUPITER 101-2 на esls.ru](https://esls.ru/price-tags/jupiter101-2/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20JUPITER%20101-2) · [Крепёж и аксессуары](../accessories/README.md)
+[Карточка JUPITER 102 на esls.ru](https://esls.ru/price-tags/jupiter101-2/) · [Запросить спецификацию](mailto:director@esls.ru?subject=ESLS%20JUPITER%20102) · [Крепёж и аксессуары](../accessories/README.md)
+
+## Как проверить образец перед заказом
+
+Обойдите островную выкладку. С обеих сторон сверьте цену и товар, проверьте высоту подвеса и путь кабеля.
+
+Ориентир для десяти устройств с НДС на 30.12.2026 — 85 700 ₽ без креплений и монтажа. [Сравнить стоимость партий](https://esls.ru/catalog/#batch-prices).
