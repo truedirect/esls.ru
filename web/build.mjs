@@ -145,14 +145,18 @@ function library() {
 }
 const cards = `<div class="cards">${families.map(([k,s,label,img])=>`<a href="${url(cat(k))}" class="card ${k}"><div class="visual"><img alt="" src="${media(img)}"></div><div class="card-caption"><b>${s}</b>${go}</div><span>${label}</span></a>`).join('')}</div>`
 const crumbs = links=>`<nav class="crumbs" aria-label="Хлебные крошки">${[a(root,'Главная'),...links].join(right)}</nav>`
-// Read only the title and canonical link. Full articles stay on GitHub and esls.ru.
+// Keep full articles on GitHub and esls.ru. Use the optional store photo on the card.
 const blogLinks = readdirSync('blog').filter(name=>name.endsWith('.md')&&name!=='README.md').sort().map(name=>{
   const source=read('blog/'+name,'utf8')
   const heading=source.match(/^# (.+)$/m)?.[1]
   const slug=name.slice(0,-3)
   const original='https://esls.ru/'+slug+'/'
   if(!heading||!/^[a-z0-9][a-z0-9-]*$/.test(slug)||!source.includes(']('+original+')'))throw Error('Check blog article '+name)
-  return a(original,'<h3>'+esc(heading)+'</h3><p>Читать на esls.ru</p>')
+  const photo=source.match(/^!\[([^\]\n]+)\]\((https:\/\/esls\.ru\/wp-content\/plugins\/esls-blog\/assets\/store-photos\/[a-z0-9-]+)-1056\.webp\)$/m)
+  const thumbnail=photo ? `<img class="blog-photo" loading="lazy" decoding="async" width="576" height="324"
+    src="${photo[2]}-576.webp" srcset="${photo[2]}-576.webp 576w, ${photo[2]}-1056.webp 1056w"
+    sizes="(max-width: 960px) calc(90vw - 44px), (max-width: 1333px) calc(45vw - 53px), 547px" alt="${esc(photo[1])}">` : ''
+  return a(original,thumbnail+'<h3>'+esc(heading)+'</h3><p>Читать на esls.ru</p>')
 }).join('')
 const home = `<section class="hero"><div class="wrap spotlight"><div class="welcome">
 <h1>База знаний ESLS</h1><p>Как выбрать электронные ценники для магазина, подобрать крепёж и передавать цены из 1С на полку.</p>
@@ -174,6 +178,7 @@ ${a('https://esls.ru/questions/cena/#model-prices','<h3>Сколько стои�
 ${a('https://esls.ru/questions/stoimost-vnedreniya/#turnkey','<h3>Что включить в смету под ключ</h3><p>Разделите стоимость оборудования, запуска и поддержки. Проверьте расходы за первый год в учебной смете на 5 000 мест.</p>')}
 ${a(root+'docs/3d-and-savings/','<h3>Как проверить смену цены</h3><p>Сравните две выкладки кофе и оцените, сколько времени займёт проверка цен на полке.</p>')}
 ${a('https://esls.ru/pricing/','<h3>Как запросить расчёт</h3><p>Начните с одного отдела или пришлите готовое предложение для сравнения.</p>')}
+${a('https://esls.ru/cases/komandor/','<h3>Как выглядят ценники в магазине «Командор»</h3><p>Рассмотрите фотографии полок и запустите короткое видео из торгового зала.</p>')}
 ${a('https://esls.ru/cases-example/#results','<h3>Как измерить эффект</h3><p>Сравните время и расходы на печать для 100 замен на полке.</p>')}
 </div></section>
 <section class="block articles"><div class="heading"><h2>Блог ESLS</h2>${a(repo+'/tree/main/blog','Статьи на GitHub'+icon('arrow-up-right'))}</div>
